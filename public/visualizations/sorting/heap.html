@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heap Sort</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="embed.css">
+</head>
+<body>
+<main>
+  <nav><a href="index.html">Overview</a><a href="bubble.html">Bubble</a><a href="merge.html">Merge</a><a href="quick.html">Quick</a><a class="active" href="heap.html">Heap</a></nav>
+  <h1>Heap Sort</h1>
+  <p class="intro">The array <b>is</b> the tree: index i has children 2i+1 and 2i+2, and its parent is (i-1)/2. The tree
+    and the bars are the same data drawn two ways, so a product lights up in both places when it moves.
+    Phase 1 builds a max-heap. Phase 2 swaps the root (most expensive) to the end, again and again.</p>
+
+  <div class="panel">
+    <svg id="tree" viewBox="0 0 960 300" width="100%" role="img" aria-label="Heap as a tree"></svg>
+    <div class="bars" id="bars" style="height:220px"></div>
+    <div class="message" id="message"></div>
+    <div class="controls">
+      <button id="reset">Reset</button><button id="prev">Prev</button>
+      <button id="next" class="primary">Next</button><button id="play">Play</button>
+      <label>Speed <input id="speed" type="range" min="100" max="1500" value="900"></label>
+      <span class="counter" id="counter"></span>
+    </div>
+    <div class="legend">
+      <span style="--c:var(--bar)">In the heap</span>
+      <span style="--c:var(--compare)">Parent and children being compared</span>
+      <span style="--c:var(--swap)">Swapped</span>
+      <span style="--c:var(--done)">Sorted (final place)</span>
+    </div>
+  </div>
+</main>
+<script src="common.js"></script>
+<script>
+  const a = PRODUCTS.map(p => ({ ...p }));
+  const rec = recorder(a);
+  const n = a.length;
+  let heapSize = n;
+  let comparisons = 0;
+  const add = (msg, marks = {}) => rec.add(msg, marks, { heapSize });
+
+  function siftDown(i, size) {
+    while (true) {
+      const left = 2 * i + 1, right = 2 * i + 2;
+      let largest = i;
+      const m = { [i]: "compare" };
+      if (left < size) { comparisons++; m[left] = "compare"; if (a[left].price > a[largest].price) largest = left; }
+      if (right < size) { comparisons++; m[right] = "compare"; if (a[right].price > a[largest].price) largest = right; }
+      if (left >= size) return;   // a leaf: nothing to compare
+      if (largest === i) {
+        add(`${label(a[i])} is not smaller than its children, so it stays`, m);
+        return;
+      }
+      add(`${label(a[i])} is smaller than its largest child ${label(a[largest])}`, m);
+      [a[i], a[largest]] = [a[largest], a[i]];
+      add(`They swap: ${a[i].name} moves up, ${a[largest].name} moves one level down`, { [i]: "swap", [largest]: "swap" });
+      i = largest;
+    }
+  }
+
+  add("Start: the 12 products as a tree. Press Next (or → / y).");
+  // PHASE 1: build max-heap, from the last parent back to the root
+  for (let i = Math.floor(n / 2) - 1; i >= 0; i--) {
+    add(`Phase 1: build max-heap. Sift down from index ${i} (${a[i].name})`, { [i]: "compare" });
+    siftDown(i, n);
+  }
+  add(`Max-heap built: every parent is at least as expensive as its children. The root is ${label(a[0])}`);
+
+  // PHASE 2: move the root to the end and repair the heap
+  for (let end = n - 1; end > 0; end--) {
+    add(`Phase 2: swap the root ${label(a[0])} with the last element in the heap, ${label(a[end])}`, { 0: "swap", [end]: "swap" });
+    [a[0], a[end]] = [a[end], a[0]];
+    rec.done.add(end);
+    heapSize = end;
+    add(`${a[end].name} is now in its final place. The heap shrinks to ${end} elements`, { 0: "swap" });
+    siftDown(0, end);
+  }
+  rec.done.add(0);
+  heapSize = 0;
+  add(`Sorted! ${comparisons} comparisons. Look at the equal prices: Heap Sort is not stable.`);
+
+  // ---- draw the tree ----
+  const COLORS = { compare: "var(--compare)", swap: "var(--swap)", done: "var(--done)", "": "var(--bar)" };
+  function drawTree(s) {
+    const svg = document.getElementById("tree");
+    const W = 960, levelH = 75, r = 30;
+    const pos = k => {
+      const level = Math.floor(Math.log2(k + 1));
+      const first = 2 ** level - 1;
+      return { x: ((k - first + 0.5) / 2 ** level) * W, y: 40 + level * levelH };
+    };
+    let html = "";
+    for (let k = 1; k < n; k++) {
+      const c = pos(k), p = pos(Math.floor((k - 1) / 2));
+      const inHeap = k < s.extra.heapSize;
+      html += `<line x1="${p.x}" y1="${p.y}" x2="${c.x}" y2="${c.y}" stroke="#cbd5e1" stroke-width="2" ${inHeap ? "" : 'stroke-dasharray="4 4"'}/>`;
+    }
+    s.arr.forEach((prod, k) => {
+      const { x, y } = pos(k);
+      const state = s.marks[k] || (s.done.has(k) ? "done" : "");
+      html += `<g opacity="${k < s.extra.heapSize || state ? 1 : 0.45}">
+        <circle cx="${x}" cy="${y}" r="${r}" style="fill:${COLORS[state] || COLORS[""]}" />
+        <text x="${x}" y="${y - 3}" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">${prod.name}</text>
+        <text x="${x}" y="${y + 11}" text-anchor="middle" font-size="11" fill="#fff">${prod.price}</text>
+        <text x="${x}" y="${y + r + 13}" text-anchor="middle" font-size="11" fill="#6b7280">[${k}]</text>
+      </g>`;
+    });
+    svg.innerHTML = html;
+  }
+
+  runVisualizer(rec.steps, { extraRender: drawTree });
+</script>
+<script src="../embed.js"></script>
+</body>
+</html>

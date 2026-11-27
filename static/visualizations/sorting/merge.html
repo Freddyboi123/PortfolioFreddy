@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merge Sort</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="embed.css">
+</head>
+<body>
+<main>
+  <nav><a href="index.html">Overview</a><a href="bubble.html">Bubble</a><a class="active" href="merge.html">Merge</a><a href="quick.html">Quick</a><a href="heap.html">Heap</a></nav>
+  <h1>Merge Sort</h1>
+  <p class="intro">The list is split in half again and again until each part has one product. Then the parts are merged
+    back together in sorted order. The left half is always finished completely before the right half starts. The
+    "waiting calls" box shows which right halves are still waiting.</p>
+
+  <div class="panel">
+    <div class="bars" id="bars"></div>
+    <div class="message" id="message"></div>
+    <div class="controls">
+      <button id="reset">Reset</button><button id="prev">Prev</button>
+      <button id="next" class="primary">Next</button><button id="play">Play</button>
+      <label>Speed <input id="speed" type="range" min="100" max="1500" value="900"></label>
+      <span class="counter" id="counter"></span>
+    </div>
+    <div class="legend">
+      <span style="--c:var(--left)">Left half</span>
+      <span style="--c:var(--right)">Right half</span>
+      <span style="--c:var(--compare)">Being compared</span>
+      <span style="--c:var(--done)">Merged (sorted part)</span>
+      <span style="--c:var(--dim)">Not in this call</span>
+    </div>
+    <div class="extra">
+      <strong>Waiting calls</strong> (top = next)
+      <div class="stack" id="stack"></div>
+    </div>
+  </div>
+</main>
+<script src="common.js"></script>
+<script>
+  const a = PRODUCTS.map(p => ({ ...p }));
+  const rec = recorder(a);
+  const waiting = [];
+  let comparisons = 0;
+
+  const names = (lo, hi) => "[" + a.slice(lo, hi + 1).map(p => p.name).join(", ") + "]";
+  // Colour lo..hi with the given state, everything else dim
+  function marks(lo, hi, fn) {
+    const m = {};
+    for (let k = 0; k < a.length; k++) m[k] = k < lo || k > hi ? "dim" : fn(k);
+    return m;
+  }
+  const add = (msg, m) => rec.add(msg, m, { stack: [...waiting].reverse() });
+
+  function mergeSort(lo, hi) {
+    if (lo >= hi) {
+      add(`${a[lo].name} is alone, so it is already sorted`, marks(lo, hi, () => "done"));
+      return;
+    }
+    // 1. DIVIDE
+    const mid = Math.floor((lo + hi + 1) / 2);   // same split as the Java code (left = first half)
+    add(`Split ${names(lo, hi)} into ${names(lo, mid - 1)} and ${names(mid, hi)}`,
+        marks(lo, hi, k => (k < mid ? "left" : "right")));
+
+    // 2. SOLVE RECURSIVELY: left first, right waits
+    waiting.push(`mergeSort(${names(mid, hi)})`);
+    mergeSort(lo, mid - 1);
+    waiting.pop();
+    mergeSort(mid, hi);
+
+    // 3. COMBINE (MERGE)
+    const left = a.slice(lo, mid), right = a.slice(mid, hi + 1);
+    let i = 0, j = 0, k = lo;
+    // While merging we show: merged so far | rest of left | rest of right
+    const show = () => { const rest = [...left.slice(i), ...right.slice(j)]; rest.forEach((p, x) => (a[k + x] = p)); };
+    const colour = () => marks(lo, hi, x =>
+      x < k ? "done" : x < k + left.length - i ? "left" : "right");
+
+    while (i < left.length && j < right.length) {
+      comparisons++;
+      show();
+      const m = colour();
+      m[k] = "compare";
+      m[k + left.length - i] = "compare";
+      const takeLeft = left[i].price <= right[j].price;   // '<=' : on equal price take LEFT first (stable)
+      const chosen = takeLeft ? left[i] : right[j];
+      const why = left[i].price === right[j].price ? " (same price, so left goes first: stable)" : " is smallest";
+      add(`Merge: ${label(left[i])} vs ${label(right[j])}. ${chosen.name}${why}`, m);
+      a[k++] = chosen;
+      takeLeft ? i++ : j++;
+    }
+    while (i < left.length) a[k++] = left[i++];
+    while (j < right.length) a[k++] = right[j++];
+    add(`Merged into ${names(lo, hi)}`, marks(lo, hi, () => "done"));
+  }
+
+  add("Start: 12 products in random order. Press Next (or → / y).", {});
+  mergeSort(0, a.length - 1);
+  for (let k = 0; k < a.length; k++) rec.done.add(k);
+  add(`Sorted! ${comparisons} comparisons. Equal prices kept their original order.`, {});
+
+  runVisualizer(rec.steps, {
+    extraRender(s) {
+      const box = document.getElementById("stack");
+      box.innerHTML = s.extra.stack.length
+        ? s.extra.stack.map(t => `<div>${t}</div>`).join("")
+        : "<em>none</em>";
+    },
+  });
+</script>
+<script src="../embed.js"></script>
+</body>
+</html>

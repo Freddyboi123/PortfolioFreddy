@@ -1,6 +1,7 @@
 {{/* Embeds an interactive visualization from static/visualizations/<name>/ in an iframe that grows to fit its content.
-     Usage: {{< algorithm-demo name="dijkstra" title="..." caption="..." >}} */}}
-{{ $src := printf "visualizations/%s/" (.Get "name") | relURL }}
+     Usage: {{< algorithm-demo name="dijkstra" title="..." caption="..." >}}
+     Optional page="bubble.html" (or "?mode=all") picks a page or query inside the folder. */}}
+{{ $src := printf "visualizations/%s/%s" (.Get "name") (.Get "page" | default "") | relURL }}
 <figure class="algo-demo not-prose">
   <iframe src="{{ $src }}" title="{{ .Get "title" }}" height="{{ .Get "height" | default 980 }}" loading="lazy"></iframe>
   <figcaption>

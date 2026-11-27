@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quick Sort</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="embed.css">
+</head>
+<body>
+<main>
+  <nav><a href="index.html">Overview</a><a href="bubble.html">Bubble</a><a href="merge.html">Merge</a><a class="active" href="quick.html">Quick</a><a href="heap.html">Heap</a></nav>
+  <h1>Quick Sort</h1>
+  <p class="intro">The last product in the part is the pivot (purple). Pointer <b>j</b> walks through the part. Products cheaper
+    than the pivot are moved to the left (blue). Then the pivot is swapped in between, and that is its final place. Try
+    the sorted input to see a bad pivot: one side is always empty.</p>
+
+  <div class="panel">
+    <div class="controls" style="margin-bottom:12px">
+      <label>Input:</label>
+      <button id="inRandom" class="primary">Random</button>
+      <button id="inSorted">Already sorted</button>
+    </div>
+    <div class="bars" id="bars"></div>
+    <div class="message" id="message"></div>
+    <div class="controls">
+      <button id="reset">Reset</button><button id="prev">Prev</button>
+      <button id="next" class="primary">Next</button><button id="play">Play</button>
+      <label>Speed <input id="speed" type="range" min="100" max="1500" value="900"></label>
+      <span class="counter" id="counter"></span>
+    </div>
+    <div class="legend">
+      <span style="--c:var(--pivot)">Pivot</span>
+      <span style="--c:var(--left)">Smaller than pivot</span>
+      <span style="--c:var(--right)">Not smaller than pivot</span>
+      <span style="--c:var(--compare)">j: being checked</span>
+      <span style="--c:var(--bar)">Not checked yet</span>
+      <span style="--c:var(--done)">In final place</span>
+      <span style="--c:var(--dim)">Not in this part</span>
+    </div>
+  </div>
+</main>
+<script src="common.js"></script>
+<script>
+  function buildSteps(input) {
+    const a = input.map(p => ({ ...p }));
+    const rec = recorder(a);
+    let comparisons = 0;
+    const names = (lo, hi) => "[" + a.slice(lo, hi + 1).map(p => p.name).join(", ") + "]";
+
+    // Colours for the part lo..hi while j is at position j and i marks the end of the "smaller" area
+    function marks(lo, hi, i, j) {
+      const m = {};
+      for (let k = 0; k < a.length; k++) {
+        if (rec.done.has(k)) continue;
+        if (k < lo || k > hi) m[k] = "dim";
+        else if (k === hi) m[k] = "pivot";
+        else if (k <= i) m[k] = "left";
+        else if (k < j) m[k] = "right";
+        else if (k === j) m[k] = "compare";
+      }
+      return m;
+    }
+
+    function quickSort(lo, hi) {
+      if (lo > hi) return;
+      if (lo === hi) {
+        rec.done.add(lo);
+        rec.add(`${a[lo].name} is alone in its part, so it is in its final place`);
+        return;
+      }
+      // PARTITION (Lomuto, last element as pivot)
+      const pivot = a[hi];
+      rec.add(`Partition ${names(lo, hi)}. Pivot is ${label(pivot)}`, marks(lo, hi, lo - 1, hi));
+      let i = lo - 1;
+      for (let j = lo; j < hi; j++) {
+        comparisons++;
+        if (a[j].price < pivot.price) {
+          i++;
+          [a[i], a[j]] = [a[j], a[i]];
+          rec.add(`j=${j}: ${a[i].name} (${a[i].price}) < ${pivot.price}, so it moves to the left side`, marks(lo, hi, i, j + 1));
+        } else {
+          rec.add(`j=${j}: ${a[j].name} (${a[j].price}) is not smaller than ${pivot.price}, so it stays on the right`, marks(lo, hi, i, j + 1));
+        }
+      }
+      const p = i + 1;
+      [a[p], a[hi]] = [a[hi], a[p]];
+      rec.done.add(p);
+      const leftSize = p - lo, rightSize = hi - p;
+      const verdict = (leftSize === 0 || rightSize === 0) && hi - lo > 1
+        ? "BAD pivot: one side is empty!"
+        : `left side has ${leftSize}, right side has ${rightSize}`;
+      rec.add(`Pivot ${pivot.name} is swapped in at index ${p}, its final place. ${verdict}`, marks(lo, hi, -1, -1));
+
+      // TWO RECURSIVE CALLS
+      quickSort(lo, p - 1);
+      quickSort(p + 1, hi);
+    }
+
+    rec.add("Start. Press Next (or → / y).");
+    quickSort(0, a.length - 1);
+    rec.add(`Sorted! ${comparisons} comparisons. Look at the equal prices: Quick Sort is not stable.`);
+    return rec.steps;
+  }
+
+  const sorted = [...PRODUCTS].sort((x, y) => x.price - y.price);
+  const btnR = document.getElementById("inRandom"), btnS = document.getElementById("inSorted");
+  btnR.onclick = () => { btnR.className = "primary"; btnS.className = ""; runVisualizer(buildSteps(PRODUCTS)); };
+  btnS.onclick = () => { btnS.className = "primary"; btnR.className = ""; runVisualizer(buildSteps(sorted)); };
+  runVisualizer(buildSteps(PRODUCTS));
+</script>
+<script src="../embed.js"></script>
+</body>
+</html>

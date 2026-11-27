@@ -7,22 +7,12 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 </copyright>
-    <lastBuildDate>Sun, 08 Nov 2026 12:30:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
-    
-    <item>
-      <title>A*</title>
-      <link>http://localhost:1313/tags/a/</link>
-      <pubDate>Sun, 08 Nov 2026 12:30:00 +0100</pubDate>
-      
-      <guid>http://localhost:1313/tags/a/</guid>
-      <description></description>
-      
-    </item>
+    <lastBuildDate>Fri, 27 Nov 2026 17:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>AP</title>
       <link>http://localhost:1313/tags/ap/</link>
-      <pubDate>Sun, 08 Nov 2026 12:30:00 +0100</pubDate>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
       
       <guid>http://localhost:1313/tags/ap/</guid>
       <description></description>
@@ -30,11 +20,271 @@
     </item>
     
     <item>
+      <title>Bubble Sort</title>
+      <link>http://localhost:1313/tags/bubble-sort/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/bubble-sort/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Divide and Conquer</title>
+      <link>http://localhost:1313/tags/divide-and-conquer/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/divide-and-conquer/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Heap</title>
+      <link>http://localhost:1313/tags/heap/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/heap/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Heap Sort</title>
+      <link>http://localhost:1313/tags/heap-sort/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/heap-sort/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Java</title>
+      <link>http://localhost:1313/tags/java/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/java/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Merge Sort</title>
+      <link>http://localhost:1313/tags/merge-sort/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/merge-sort/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Quick Sort</title>
+      <link>http://localhost:1313/tags/quick-sort/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/quick-sort/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Recursion</title>
+      <link>http://localhost:1313/tags/recursion/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/recursion/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Sorting</title>
+      <link>http://localhost:1313/tags/sorting/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/sorting/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Stability</title>
+      <link>http://localhost:1313/tags/stability/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/stability/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Visualization</title>
+      <link>http://localhost:1313/tags/visualization/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/visualization/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Backtracking</title>
+      <link>http://localhost:1313/tags/backtracking/</link>
+      <pubDate>Fri, 27 Nov 2026 16:30:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/backtracking/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
       <title>Graphs</title>
       <link>http://localhost:1313/tags/graphs/</link>
-      <pubDate>Sun, 08 Nov 2026 12:30:00 +0100</pubDate>
+      <pubDate>Fri, 27 Nov 2026 16:30:00 +0100</pubDate>
       
       <guid>http://localhost:1313/tags/graphs/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Maze</title>
+      <link>http://localhost:1313/tags/maze/</link>
+      <pubDate>Fri, 27 Nov 2026 16:30:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/maze/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>ArrayDeque</title>
+      <link>http://localhost:1313/tags/arraydeque/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/arraydeque/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>ArrayList</title>
+      <link>http://localhost:1313/tags/arraylist/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/arraylist/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Big-O</title>
+      <link>http://localhost:1313/tags/big-o/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/big-o/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Comparable</title>
+      <link>http://localhost:1313/tags/comparable/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/comparable/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Complexity</title>
+      <link>http://localhost:1313/tags/complexity/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/complexity/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Hashing</title>
+      <link>http://localhost:1313/tags/hashing/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/hashing/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>HashSet</title>
+      <link>http://localhost:1313/tags/hashset/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/hashset/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>LinkedList</title>
+      <link>http://localhost:1313/tags/linkedlist/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/linkedlist/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>PriorityQueue</title>
+      <link>http://localhost:1313/tags/priorityqueue/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/priorityqueue/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Queue</title>
+      <link>http://localhost:1313/tags/queue/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/queue/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Stack</title>
+      <link>http://localhost:1313/tags/stack/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/stack/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>TreeSet</title>
+      <link>http://localhost:1313/tags/treeset/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/treeset/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>A*</title>
+      <link>http://localhost:1313/tags/a/</link>
+      <pubDate>Sun, 08 Nov 2026 12:30:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/tags/a/</guid>
       <description></description>
       
     </item>
@@ -50,31 +300,11 @@
     </item>
     
     <item>
-      <title>Java</title>
-      <link>http://localhost:1313/tags/java/</link>
-      <pubDate>Sun, 08 Nov 2026 12:30:00 +0100</pubDate>
-      
-      <guid>http://localhost:1313/tags/java/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>Shortest Path</title>
       <link>http://localhost:1313/tags/shortest-path/</link>
       <pubDate>Sun, 08 Nov 2026 12:30:00 +0100</pubDate>
       
       <guid>http://localhost:1313/tags/shortest-path/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Visualization</title>
-      <link>http://localhost:1313/tags/visualization/</link>
-      <pubDate>Sun, 08 Nov 2026 12:30:00 +0100</pubDate>
-      
-      <guid>http://localhost:1313/tags/visualization/</guid>
       <description></description>
       
     </item>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Backtracking on Frederik</title>
+    <link>http://localhost:1313/posts/advanced-programming/backtracking/</link>
+    <description>Recent content in Backtracking on Frederik</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Fri, 27 Nov 2026 16:30:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/posts/advanced-programming/backtracking/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Backtracking: the first way through a maze</title>
+      <link>http://localhost:1313/posts/advanced-programming/backtracking/first-solution/</link>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/backtracking/first-solution/</guid>
+      <description>How I solved a 6×6 maze with recursive backtracking in Java, using an int[][] path both to remember the route and to print it, and a call-stack trace that shows every step.</description>
+      
+    </item>
+    
+    <item>
+      <title>Backtracking: every way through the maze</title>
+      <link>http://localhost:1313/posts/advanced-programming/backtracking/all-solutions/</link>
+      <pubDate>Fri, 27 Nov 2026 16:30:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/backtracking/all-solutions/</guid>
+      <description>How I extended the maze solver to find all solutions: the maze as a graph of MazeNode objects, a prev map that is both the visited set and the route, and a snapshot of the route every time the goal is reached.</description>
+      
+    </item>
+    
+  </channel>
+</rss>

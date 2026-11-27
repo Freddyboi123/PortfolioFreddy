@@ -7,7 +7,37 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 </copyright>
-    <lastBuildDate>Sun, 08 Nov 2026 12:30:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/categories/advanced-programming/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 27 Nov 2026 17:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/categories/advanced-programming/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Bubble Sort: swapping neighbours, with early exit</title>
+      <link>http://localhost:1313/posts/advanced-programming/sortering/bubble-sort/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/sortering/bubble-sort/</guid>
+      <description>How I implemented Bubble Sort in Java on 12 webshop products, with early exit and a &amp;gt; comparison that keeps it stable, and how the program pauses at every step so the sort can be followed.</description>
+      
+    </item>
+    
+    <item>
+      <title>Backtracking: the first way through a maze</title>
+      <link>http://localhost:1313/posts/advanced-programming/backtracking/first-solution/</link>
+      <pubDate>Fri, 27 Nov 2026 16:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/backtracking/first-solution/</guid>
+      <description>How I solved a 6×6 maze with recursive backtracking in Java, using an int[][] path both to remember the route and to print it, and a call-stack trace that shows every step.</description>
+      
+    </item>
+    
+    <item>
+      <title>ArrayList vs LinkedList: index, insert, remove and add to the front</title>
+      <link>http://localhost:1313/posts/advanced-programming/kompleksitet/lists/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/lists/</guid>
+      <description>How I timed get, add, remove and addFirst on an ArrayList and a LinkedList with 500,000 elements, what Big-O predicts, and why one of my measurements turned out the opposite of what I expected.</description>
+      
+    </item>
     
     <item>
       <title>Dijkstra: shortest route on a directed road network</title>
@@ -20,12 +50,82 @@
     </item>
     
     <item>
+      <title>Merge Sort: divide, solve recursively, merge</title>
+      <link>http://localhost:1313/posts/advanced-programming/sortering/merge-sort/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/sortering/merge-sort/</guid>
+      <description>How I implemented recursive Merge Sort in Java on 12 webshop products, with indentation that shows the recursion depth and a &amp;lt;= comparison that keeps it stable.</description>
+      
+    </item>
+    
+    <item>
+      <title>Backtracking: every way through the maze</title>
+      <link>http://localhost:1313/posts/advanced-programming/backtracking/all-solutions/</link>
+      <pubDate>Fri, 27 Nov 2026 16:30:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/backtracking/all-solutions/</guid>
+      <description>How I extended the maze solver to find all solutions: the maze as a graph of MazeNode objects, a prev map that is both the visited set and the route, and a snapshot of the route every time the goal is reached.</description>
+      
+    </item>
+    
+    <item>
+      <title>ArrayList vs HashSet: contains</title>
+      <link>http://localhost:1313/posts/advanced-programming/kompleksitet/contains/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/contains/</guid>
+      <description>How I timed contains on an ArrayList and a HashSet with 500,000 numbers, for the first element, the last element and a missing element, and how the results match O(n) vs O(1).</description>
+      
+    </item>
+    
+    <item>
       <title>A*: shortest route between cities on a grid</title>
       <link>http://localhost:1313/posts/advanced-programming/grafer-og-korteste-vej/astar/</link>
       <pubDate>Sun, 08 Nov 2026 12:30:00 +0100</pubDate>
       
       <guid>http://localhost:1313/posts/advanced-programming/grafer-og-korteste-vej/astar/</guid>
       <description>How I implemented A* in Java on a 12×12 grid with 8 named cities, using Manhattan distance as the heuristic, and how the visualization compares it with Dijkstra.</description>
+      
+    </item>
+    
+    <item>
+      <title>Quick Sort: partitioning around a pivot</title>
+      <link>http://localhost:1313/posts/advanced-programming/sortering/quick-sort/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/sortering/quick-sort/</guid>
+      <description>How I implemented Quick Sort in Java with Lomuto partitioning and the last element as the pivot, why it isn&amp;rsquo;t stable, and how already sorted input makes it O(n²).</description>
+      
+    </item>
+    
+    <item>
+      <title>TreeSet vs HashSet: add, remove and find with my own Student class</title>
+      <link>http://localhost:1313/posts/advanced-programming/kompleksitet/sets/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/sets/</guid>
+      <description>How I made a Student class that works in both a TreeSet (compareTo) and a HashSet (equals and hashCode), and what the timings and the print order show about O(log n) vs O(1).</description>
+      
+    </item>
+    
+    <item>
+      <title>Heap Sort: a max-heap inside the array</title>
+      <link>http://localhost:1313/posts/advanced-programming/sortering/heap-sort/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/sortering/heap-sort/</guid>
+      <description>How I implemented Heap Sort in Java by building a max-heap directly in the array (children at 2i+1 and 2i+2), and how the visualization draws the tree and the array side by side.</description>
+      
+    </item>
+    
+    <item>
+      <title>PriorityQueue vs ArrayDeque: queue and stack operations</title>
+      <link>http://localhost:1313/posts/advanced-programming/kompleksitet/queues/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/queues/</guid>
+      <description>How I timed offer, poll, push and pop on a PriorityQueue and an ArrayDeque with 500,000 elements, filled in the worst-case order for the heap, and how the results show O(log n) vs O(1).</description>
       
     </item>
     

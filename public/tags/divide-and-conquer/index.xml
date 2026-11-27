@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Divide and Conquer on Frederik</title>
+    <link>http://localhost:1313/tags/divide-and-conquer/</link>
+    <description>Recent content in Divide and Conquer on Frederik</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Fri, 27 Nov 2026 17:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/divide-and-conquer/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Merge Sort: divide, solve recursively, merge</title>
+      <link>http://localhost:1313/posts/advanced-programming/sortering/merge-sort/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/sortering/merge-sort/</guid>
+      <description>How I implemented recursive Merge Sort in Java on 12 webshop products, with indentation that shows the recursion depth and a &amp;lt;= comparison that keeps it stable.</description>
+      
+    </item>
+    
+    <item>
+      <title>Quick Sort: partitioning around a pivot</title>
+      <link>http://localhost:1313/posts/advanced-programming/sortering/quick-sort/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/sortering/quick-sort/</guid>
+      <description>How I implemented Quick Sort in Java with Lomuto partitioning and the last element as the pivot, why it isn&amp;rsquo;t stable, and how already sorted input makes it O(n²).</description>
+      
+    </item>
+    
+  </channel>
+</rss>

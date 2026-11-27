@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backtracking – maze</title>
+<style>
+    :root {
+        --bg1: #eef2f8;
+        --bg2: #dfe7f3;
+        --card: #ffffff;
+        --text: #1e293b;
+        --muted: #64748b;
+        --border: #e2e8f0;
+        --accent: #4f46e5;
+
+        --wall: #334155;
+        --open: #f1f5f9;
+        --path: #60a5fa;
+        --current: #f59e0b;
+        --dead: #fecaca;
+        --reject: #f43f5e;
+        --goal: #e11d48;
+        --solution: #34d399;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+        margin: 0;
+        padding: 24px;
+        font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+        color: var(--text);
+        background: linear-gradient(160deg, var(--bg1), var(--bg2));
+        min-height: 100vh;
+    }
+
+    header { margin-bottom: 16px; }
+    header h1 { margin: 0; font-size: 26px; letter-spacing: -0.5px; }
+    header p { margin: 4px 0 0; color: var(--muted); }
+
+    .card {
+        background: var(--card);
+        border-radius: 14px;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 8px 24px rgba(15, 23, 42, .08);
+        padding: 14px 16px;
+    }
+    .card h3 {
+        margin: 0 0 10px;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: var(--muted);
+    }
+
+    #toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 16px; }
+    #toolbar label { font-size: 13px; color: var(--muted); font-weight: 600; }
+    .group { display: flex; align-items: center; gap: 6px; }
+    .spacer { flex: 1; }
+
+    select, button {
+        font: inherit;
+        font-size: 14px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        padding: 6px 12px;
+        background: #f8fafc;
+        color: var(--text);
+        cursor: pointer;
+        transition: background .15s, transform .05s, box-shadow .15s;
+    }
+    select:hover, button:hover:not(:disabled) { background: #eef2ff; }
+    button:active:not(:disabled) { transform: translateY(1px); }
+    button:disabled { opacity: .4; cursor: default; }
+    button.primary { background: var(--accent); border-color: var(--accent); color: white; box-shadow: 0 2px 8px rgba(79, 70, 229, .35); }
+    button.primary:hover:not(:disabled) { background: #4338ca; }
+    input[type=range] { accent-color: var(--accent); width: 90px; }
+
+    #progress { flex-basis: 100%; height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; }
+    #progressBar { height: 100%; width: 0; background: linear-gradient(90deg, var(--accent), #8b5cf6); transition: width .3s ease; }
+    #stepLabel { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+    #wrap { display: flex; gap: 16px; align-items: flex-start; flex-wrap: wrap; }
+    #mapCard { padding: 14px; }
+    #side { width: 360px; display: flex; flex-direction: column; gap: 16px; }
+
+    #maze { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; width: 100%; max-width: 460px; margin: 0 auto; }
+    .cell {
+        aspect-ratio: 1;
+        border-radius: 8px;
+        background: var(--open);
+        border: 2px solid transparent;
+        display: flex; align-items: center; justify-content: center; flex-direction: column;
+        font-weight: 700; font-size: 20px; font-variant-numeric: tabular-nums;
+        position: relative;
+        transition: background .3s, border-color .3s;
+        user-select: none;
+    }
+    .cell.editable { cursor: pointer; }
+    .cell.editable:hover { border-color: var(--accent); }
+    .cell .coord { position: absolute; left: 5px; top: 3px; font-size: 10px; font-weight: 600; color: var(--muted); }
+    .cell .tag { position: absolute; right: 5px; bottom: 3px; font-size: 10px; letter-spacing: 1px; color: var(--accent); }
+    .cell.wall { background: var(--wall); }
+    .cell.wall .coord { color: #94a3b8; }
+    .cell.path { background: var(--path); color: white; }
+    .cell.path .coord { color: #dbeafe; }
+    .cell.dead { background: var(--dead); }
+    .cell.solution { background: var(--solution); color: white; }
+    .cell.current { background: var(--current); color: white; box-shadow: 0 0 0 4px rgba(245, 158, 11, .35); }
+    .cell.current .coord, .cell.solution .coord { color: #fff7ed; }
+    .cell.reject { border-color: var(--reject); box-shadow: 0 0 0 4px rgba(244, 63, 94, .3); }
+    .cell.reject::after { content: "✗"; position: absolute; color: var(--reject); font-size: 30px; }
+    .cell.goal.current { background: var(--goal); }
+
+    #outside { text-align: center; min-height: 20px; margin-top: 8px; font-size: 13px; color: var(--reject); font-weight: 600; }
+
+    #legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 10px 4px 4px; font-size: 13px; color: var(--muted); }
+    #legend span::before {
+        content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px;
+        margin-right: 6px; vertical-align: -1px; background: var(--c);
+    }
+
+    #msg {
+        border-left: 4px solid var(--accent);
+        padding: 8px 12px;
+        background: #f8fafc;
+        border-radius: 0 8px 8px 0;
+        font-size: 14px;
+        line-height: 1.45;
+        min-height: 64px;
+        transition: border-color .3s;
+    }
+    #msg.mark { border-color: var(--path); }
+    #msg.reject, #msg.back { border-color: var(--reject); }
+    #msg.goal, #msg.done { border-color: var(--solution); }
+
+    #stack { display: flex; flex-direction: column; gap: 4px; font-family: ui-monospace, Consolas, monospace; font-size: 13px; }
+    .frame { padding: 4px 8px; border-left: 3px solid var(--path); background: #eff6ff; border-radius: 0 6px 6px 0; }
+    .frame.top { border-color: var(--current); background: #fffbeb; font-weight: 700; }
+    .frame .dir { color: var(--muted); font-weight: 400; }
+    .empty { color: var(--muted); font-size: 13px; font-style: italic; }
+
+    #solutions { display: flex; flex-direction: column; gap: 6px; font-size: 13px; }
+    .sol { padding: 6px 8px; border-radius: 8px; background: #ecfdf5; border: 1px solid #a7f3d0; cursor: default; }
+    .sol strong { color: #047857; }
+    .sol code { display: block; margin-top: 2px; font-size: 11px; color: var(--muted); word-break: break-word; }
+
+    .hint { font-size: 12px; color: var(--muted); margin-top: 6px; }
+    kbd { background: #f1f5f9; border: 1px solid var(--border); border-radius: 4px; padding: 0 5px; font-size: 11px; }
+</style>
+<link rel="stylesheet" href="../embed.css">
+</head>
+<body>
+<header>
+    <h1>Backtracking in a maze</h1>
+    <p>The recursive solveMaze from the assignment, one call at a time (directions: down, right, up, left)</p>
+</header>
+<script src="Visual.js"></script>
+<script src="../embed.js"></script>
+</body>
+</html>

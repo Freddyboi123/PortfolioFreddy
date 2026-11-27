@@ -1,0 +1,5 @@
+/* Overrides for when a page from the Sortering repo (visual/) is embedded in a blog post.
+   The other files here are copies of the repo's visual/ folder; only this stylesheet and ../embed.js are added to each page. */
+.embedded nav { display: none; }
+.embedded main { padding: 8px 4px 12px; }
+.embedded h1 { margin-top: 0; }

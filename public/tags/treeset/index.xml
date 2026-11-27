@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>TreeSet on Frederik</title>
+    <link>http://localhost:1313/tags/treeset/</link>
+    <description>Recent content in TreeSet on Frederik</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Thu, 19 Nov 2026 22:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/treeset/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>TreeSet vs HashSet: add, remove and find with my own Student class</title>
+      <link>http://localhost:1313/posts/advanced-programming/kompleksitet/sets/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/sets/</guid>
+      <description>How I made a Student class that works in both a TreeSet (compareTo) and a HashSet (equals and hashCode), and what the timings and the print order show about O(log n) vs O(1).</description>
+      
+    </item>
+    
+  </channel>
+</rss>

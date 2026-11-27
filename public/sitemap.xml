@@ -3,6 +3,24 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
+    <loc>http://localhost:1313/posts/advanced-programming/sortering/bubble-sort/</loc>
+    <lastmod>2026-11-27T17:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/advanced-programming/backtracking/first-solution/</loc>
+    <lastmod>2026-11-27T16:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/advanced-programming/kompleksitet/lists/</loc>
+    <lastmod>2026-11-19T22:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/posts/advanced-programming/grafer-og-korteste-vej/dijkstra/</loc>
     <lastmod>2026-11-08T12:00:00+01:00</lastmod>
     <changefreq>daily</changefreq>
@@ -21,6 +39,30 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>http://localhost:1313/posts/advanced-programming/sortering/merge-sort/</loc>
+    <lastmod>2026-11-27T17:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/advanced-programming/backtracking/all-solutions/</loc>
+    <lastmod>2026-11-27T16:30:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/advanced-programming/kompleksitet/contains/</loc>
+    <lastmod>2026-11-19T22:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/advanced-programming/kompleksitet/</loc>
+    <lastmod>2026-11-19T22:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>http://localhost:1313/posts/advanced-programming/grafer-og-korteste-vej/astar/</loc>
     <lastmod>2026-11-08T12:30:00+01:00</lastmod>
     <changefreq>daily</changefreq>
@@ -34,7 +76,43 @@
   </url>
   <url>
     <loc>http://localhost:1313/posts/advanced-programming/</loc>
-    <lastmod>2026-11-08T12:30:00+01:00</lastmod>
+    <lastmod>2026-11-27T17:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/advanced-programming/sortering/quick-sort/</loc>
+    <lastmod>2026-11-27T17:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/advanced-programming/backtracking/</loc>
+    <lastmod>2026-11-27T16:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/advanced-programming/kompleksitet/sets/</loc>
+    <lastmod>2026-11-19T22:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/advanced-programming/sortering/heap-sort/</loc>
+    <lastmod>2026-11-27T17:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/advanced-programming/sortering/</loc>
+    <lastmod>2026-11-27T17:00:00+01:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/advanced-programming/kompleksitet/queues/</loc>
+    <lastmod>2026-11-19T22:00:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -118,13 +196,13 @@
   </url>
   <url>
     <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-11-08T12:30:00+01:00</lastmod>
+    <lastmod>2026-11-27T17:00:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-11-08T12:30:00+01:00</lastmod>
+    <lastmod>2026-11-27T17:00:00+01:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorting Visualized</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="embed.css">
+</head>
+<body>
+<main>
+  <h1>Sorting visualized</h1>
+  <p class="intro">12 webshop products sorted by price, the same data as the Java program. Three pairs have the same
+    price (Kasket/Handsker 99, T-shirt/Skjorte 149, Hue/Tørklæde 199). Look at their order at the end to see which
+    algorithms are stable.</p>
+  <div class="cards">
+    <a href="bubble.html"><strong>Bubble Sort</strong><span>Swap neighbours. O(n) to O(n²). Stable.</span></a>
+    <a href="merge.html"><strong>Merge Sort</strong><span>Split and merge. Always O(n log n). Stable.</span></a>
+    <a href="quick.html"><strong>Quick Sort</strong><span>Partition around a pivot. O(n log n), worst O(n²). Not stable.</span></a>
+    <a href="heap.html"><strong>Heap Sort</strong><span>Max-heap in the array. Always O(n log n). Not stable.</span></a>
+  </div>
+</main>
+<script src="../embed.js"></script>
+</body>
+</html>

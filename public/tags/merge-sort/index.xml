@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Merge Sort on Frederik</title>
+    <link>http://localhost:1313/tags/merge-sort/</link>
+    <description>Recent content in Merge Sort on Frederik</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Fri, 27 Nov 2026 17:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/merge-sort/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Merge Sort: divide, solve recursively, merge</title>
+      <link>http://localhost:1313/posts/advanced-programming/sortering/merge-sort/</link>
+      <pubDate>Fri, 27 Nov 2026 17:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/sortering/merge-sort/</guid>
+      <description>How I implemented recursive Merge Sort in Java on 12 webshop products, with indentation that shows the recursion depth and a &amp;lt;= comparison that keeps it stable.</description>
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -15,4 +15,4 @@ entry_label = "Part"
   showBreadcrumbs = true
 +++
 
-Write-ups of the assignments in **Advanced Programming**. Each assignment covers the task, how I solved it and the code. All the code is in my [AdvancedPrograming repository on GitHub](https://github.com/Freddyboi123/AdvancedPrograming).
+Write-ups of the assignments in **Advanced Programming**. Each assignment covers the task, how I solved it and the code. Each assignment has its own repository on GitHub, linked from its page.

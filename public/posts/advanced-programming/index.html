@@ -232,15 +232,15 @@
       "name": ""
     },
     "copyrightYear": "2026",
-    "dateCreated": "2026-11-08T12:30:00\u002b01:00",
-    "datePublished": "2026-11-08T12:30:00\u002b01:00",
+    "dateCreated": "2026-11-27T17:00:00\u002b01:00",
+    "datePublished": "2026-11-27T17:00:00\u002b01:00",
     
-    "dateModified": "2026-11-08T12:30:00\u002b01:00",
+    "dateModified": "2026-11-27T17:00:00\u002b01:00",
     
     
     
     "mainEntityOfPage": "http://localhost:1313/posts/advanced-programming/",
-    "wordCount":  29 
+    "wordCount":  31 
   }]
   </script>
 
@@ -503,7 +503,7 @@
         <a class="blog-back" href="/posts/">← All courses</a>
         <p class="blog-kicker"><span class="course-dot"></span>AP · Assignments</p>
         <h1>Advanced Programming</h1>
-        <div class="blog-intro"><p>Write-ups of the assignments in <strong>Advanced Programming</strong>. Each assignment covers the task, how I solved it and the code. All the code is in my <a href="https://github.com/Freddyboi123/AdvancedPrograming"  target="_blank" rel="noreferrer">AdvancedPrograming repository on GitHub</a>.</p>
+        <div class="blog-intro"><p>Write-ups of the assignments in <strong>Advanced Programming</strong>. Each assignment covers the task, how I solved it and the code. Each assignment has its own repository on GitHub, linked from its page.</p>
 </div>
       </header>
       
@@ -533,6 +533,153 @@
           <strong>A*: shortest route between cities on a grid</strong>
           <span class="week-summary">How I implemented A* in Java on a 12×12 grid with 8 named cities, using Manhattan distance as the heuristic, and how the visualization compares it with Dijkstra.</span>
           <span class="week-date">November 8, 2026</span>
+        </span>
+        <span class="week-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+  
+</ol>
+
+          </section>
+        
+          <section class="task-group">
+            <h2 class="blog-subheading task-heading"><a href="/posts/advanced-programming/kompleksitet/">Kompleksitet <span aria-hidden="true">↗</span></a></h2>
+            
+<ol class="week-list course--sky">
+  
+    <li>
+      <a class="week-row" href="/posts/advanced-programming/kompleksitet/lists/">
+        <span class="week-number"><small>Part</small>1</span>
+        <span class="week-copy">
+          <strong>ArrayList vs LinkedList: index, insert, remove and add to the front</strong>
+          <span class="week-summary">How I timed get, add, remove and addFirst on an ArrayList and a LinkedList with 500,000 elements, what Big-O predicts, and why one of my measurements turned out the opposite of what I expected.</span>
+          <span class="week-date">November 19, 2026</span>
+        </span>
+        <span class="week-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+  
+    <li>
+      <a class="week-row" href="/posts/advanced-programming/kompleksitet/contains/">
+        <span class="week-number"><small>Part</small>2</span>
+        <span class="week-copy">
+          <strong>ArrayList vs HashSet: contains</strong>
+          <span class="week-summary">How I timed contains on an ArrayList and a HashSet with 500,000 numbers, for the first element, the last element and a missing element, and how the results match O(n) vs O(1).</span>
+          <span class="week-date">November 19, 2026</span>
+        </span>
+        <span class="week-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+  
+    <li>
+      <a class="week-row" href="/posts/advanced-programming/kompleksitet/sets/">
+        <span class="week-number"><small>Part</small>3</span>
+        <span class="week-copy">
+          <strong>TreeSet vs HashSet: add, remove and find with my own Student class</strong>
+          <span class="week-summary">How I made a Student class that works in both a TreeSet (compareTo) and a HashSet (equals and hashCode), and what the timings and the print order show about O(log n) vs O(1).</span>
+          <span class="week-date">November 19, 2026</span>
+        </span>
+        <span class="week-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+  
+    <li>
+      <a class="week-row" href="/posts/advanced-programming/kompleksitet/queues/">
+        <span class="week-number"><small>Part</small>4</span>
+        <span class="week-copy">
+          <strong>PriorityQueue vs ArrayDeque: queue and stack operations</strong>
+          <span class="week-summary">How I timed offer, poll, push and pop on a PriorityQueue and an ArrayDeque with 500,000 elements, filled in the worst-case order for the heap, and how the results show O(log n) vs O(1).</span>
+          <span class="week-date">November 19, 2026</span>
+        </span>
+        <span class="week-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+  
+</ol>
+
+          </section>
+        
+          <section class="task-group">
+            <h2 class="blog-subheading task-heading"><a href="/posts/advanced-programming/backtracking/">Backtracking <span aria-hidden="true">↗</span></a></h2>
+            
+<ol class="week-list course--sky">
+  
+    <li>
+      <a class="week-row" href="/posts/advanced-programming/backtracking/first-solution/">
+        <span class="week-number"><small>Part</small>1</span>
+        <span class="week-copy">
+          <strong>Backtracking: the first way through a maze</strong>
+          <span class="week-summary">How I solved a 6×6 maze with recursive backtracking in Java, using an int[][] path both to remember the route and to print it, and a call-stack trace that shows every step.</span>
+          <span class="week-date">November 27, 2026</span>
+        </span>
+        <span class="week-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+  
+    <li>
+      <a class="week-row" href="/posts/advanced-programming/backtracking/all-solutions/">
+        <span class="week-number"><small>Part</small>2</span>
+        <span class="week-copy">
+          <strong>Backtracking: every way through the maze</strong>
+          <span class="week-summary">How I extended the maze solver to find all solutions: the maze as a graph of MazeNode objects, a prev map that is both the visited set and the route, and a snapshot of the route every time the goal is reached.</span>
+          <span class="week-date">November 27, 2026</span>
+        </span>
+        <span class="week-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+  
+</ol>
+
+          </section>
+        
+          <section class="task-group">
+            <h2 class="blog-subheading task-heading"><a href="/posts/advanced-programming/sortering/">Sortering <span aria-hidden="true">↗</span></a></h2>
+            
+<ol class="week-list course--sky">
+  
+    <li>
+      <a class="week-row" href="/posts/advanced-programming/sortering/bubble-sort/">
+        <span class="week-number"><small>Part</small>1</span>
+        <span class="week-copy">
+          <strong>Bubble Sort: swapping neighbours, with early exit</strong>
+          <span class="week-summary">How I implemented Bubble Sort in Java on 12 webshop products, with early exit and a &gt; comparison that keeps it stable, and how the program pauses at every step so the sort can be followed.</span>
+          <span class="week-date">November 27, 2026</span>
+        </span>
+        <span class="week-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+  
+    <li>
+      <a class="week-row" href="/posts/advanced-programming/sortering/merge-sort/">
+        <span class="week-number"><small>Part</small>2</span>
+        <span class="week-copy">
+          <strong>Merge Sort: divide, solve recursively, merge</strong>
+          <span class="week-summary">How I implemented recursive Merge Sort in Java on 12 webshop products, with indentation that shows the recursion depth and a &lt;= comparison that keeps it stable.</span>
+          <span class="week-date">November 27, 2026</span>
+        </span>
+        <span class="week-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+  
+    <li>
+      <a class="week-row" href="/posts/advanced-programming/sortering/quick-sort/">
+        <span class="week-number"><small>Part</small>3</span>
+        <span class="week-copy">
+          <strong>Quick Sort: partitioning around a pivot</strong>
+          <span class="week-summary">How I implemented Quick Sort in Java with Lomuto partitioning and the last element as the pivot, why it isn&rsquo;t stable, and how already sorted input makes it O(n²).</span>
+          <span class="week-date">November 27, 2026</span>
+        </span>
+        <span class="week-arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+  
+    <li>
+      <a class="week-row" href="/posts/advanced-programming/sortering/heap-sort/">
+        <span class="week-number"><small>Part</small>4</span>
+        <span class="week-copy">
+          <strong>Heap Sort: a max-heap inside the array</strong>
+          <span class="week-summary">How I implemented Heap Sort in Java by building a max-heap directly in the array (children at 2i+1 and 2i+2), and how the visualization draws the tree and the array side by side.</span>
+          <span class="week-date">November 27, 2026</span>
         </span>
         <span class="week-arrow" aria-hidden="true">↗</span>
       </a>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ArrayList on Frederik</title>
+    <link>http://localhost:1313/tags/arraylist/</link>
+    <description>Recent content in ArrayList on Frederik</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Thu, 19 Nov 2026 22:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/arraylist/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>ArrayList vs LinkedList: index, insert, remove and add to the front</title>
+      <link>http://localhost:1313/posts/advanced-programming/kompleksitet/lists/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/lists/</guid>
+      <description>How I timed get, add, remove and addFirst on an ArrayList and a LinkedList with 500,000 elements, what Big-O predicts, and why one of my measurements turned out the opposite of what I expected.</description>
+      
+    </item>
+    
+    <item>
+      <title>ArrayList vs HashSet: contains</title>
+      <link>http://localhost:1313/posts/advanced-programming/kompleksitet/contains/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/contains/</guid>
+      <description>How I timed contains on an ArrayList and a HashSet with 500,000 numbers, for the first element, the last element and a missing element, and how the results match O(n) vs O(1).</description>
+      
+    </item>
+    
+  </channel>
+</rss>

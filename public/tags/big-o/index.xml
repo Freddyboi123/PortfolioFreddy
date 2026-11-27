@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Big-O on Frederik</title>
+    <link>http://localhost:1313/tags/big-o/</link>
+    <description>Recent content in Big-O on Frederik</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Thu, 19 Nov 2026 22:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/big-o/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>ArrayList vs LinkedList: index, insert, remove and add to the front</title>
+      <link>http://localhost:1313/posts/advanced-programming/kompleksitet/lists/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/lists/</guid>
+      <description>How I timed get, add, remove and addFirst on an ArrayList and a LinkedList with 500,000 elements, what Big-O predicts, and why one of my measurements turned out the opposite of what I expected.</description>
+      
+    </item>
+    
+    <item>
+      <title>ArrayList vs HashSet: contains</title>
+      <link>http://localhost:1313/posts/advanced-programming/kompleksitet/contains/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/contains/</guid>
+      <description>How I timed contains on an ArrayList and a HashSet with 500,000 numbers, for the first element, the last element and a missing element, and how the results match O(n) vs O(1).</description>
+      
+    </item>
+    
+    <item>
+      <title>TreeSet vs HashSet: add, remove and find with my own Student class</title>
+      <link>http://localhost:1313/posts/advanced-programming/kompleksitet/sets/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/sets/</guid>
+      <description>How I made a Student class that works in both a TreeSet (compareTo) and a HashSet (equals and hashCode), and what the timings and the print order show about O(log n) vs O(1).</description>
+      
+    </item>
+    
+    <item>
+      <title>PriorityQueue vs ArrayDeque: queue and stack operations</title>
+      <link>http://localhost:1313/posts/advanced-programming/kompleksitet/queues/</link>
+      <pubDate>Thu, 19 Nov 2026 22:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/queues/</guid>
+      <description>How I timed offer, poll, push and pop on a PriorityQueue and an ArrayDeque with 500,000 elements, filled in the worst-case order for the heap, and how the results show O(log n) vs O(1).</description>
+      
+    </item>
+    
+  </channel>
+</rss>

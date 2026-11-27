@@ -7,7 +7,7 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 </copyright>
-    <lastBuildDate>Sun, 08 Nov 2026 12:30:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/graphs/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 27 Nov 2026 16:30:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/graphs/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Dijkstra: shortest route on a directed road network</title>
@@ -16,6 +16,16 @@
       
       <guid>http://localhost:1313/posts/advanced-programming/grafer-og-korteste-vej/dijkstra/</guid>
       <description>How I implemented Dijkstra&amp;rsquo;s algorithm in Java on a road network of 8 cities on Zealand with weighted, directed roads, and how I visualized it step by step.</description>
+      
+    </item>
+    
+    <item>
+      <title>Backtracking: every way through the maze</title>
+      <link>http://localhost:1313/posts/advanced-programming/backtracking/all-solutions/</link>
+      <pubDate>Fri, 27 Nov 2026 16:30:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/posts/advanced-programming/backtracking/all-solutions/</guid>
+      <description>How I extended the maze solver to find all solutions: the maze as a graph of MazeNode objects, a prev map that is both the visited set and the route, and a snapshot of the route every time the goal is reached.</description>
       
     </item>
     
