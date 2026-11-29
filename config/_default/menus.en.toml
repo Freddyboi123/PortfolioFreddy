@@ -14,6 +14,11 @@
   name = "Blog"
   url = "/posts/"
   weight = 10
+
+[[main]]
+  name = "Projects"
+  url = "/projects/"
+  weight = 20
   
 #[[main]]
 #  name = "example sub-menu 1"

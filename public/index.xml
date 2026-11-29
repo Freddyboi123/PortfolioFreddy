@@ -7,7 +7,7 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 </copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 17:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 29 Nov 2026 18:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Bubble Sort: swapping neighbours, with early exit</title>
@@ -256,6 +256,16 @@
       
       <guid>http://localhost:1313/posts/sys/week-40/</guid>
       <description>Quality assurance in a Scrum project: the test pyramid, test strategy, what to automate, test case design techniques, testability and quality as a continuous part of the sprint.</description>
+      
+    </item>
+    
+    <item>
+      <title>MTOGO: a food delivery platform</title>
+      <link>http://localhost:1313/projects/mtogo/</link>
+      <pubDate>Sun, 29 Nov 2026 18:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/projects/mtogo/</guid>
+      <description>A full-stack food delivery platform built by a team of four in three weeks with Java, React, Docker and a full CI/CD pipeline. I ran the server and the DevOps setup, and built the delivery bonus, rating and restaurant management features.</description>
       
     </item>
     

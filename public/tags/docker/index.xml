@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Docker on Frederik</title>
+    <link>http://localhost:1313/tags/docker/</link>
+    <description>Recent content in Docker on Frederik</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 </copyright>
+    <lastBuildDate>Sun, 29 Nov 2026 18:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/docker/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>MTOGO: a food delivery platform</title>
+      <link>http://localhost:1313/projects/mtogo/</link>
+      <pubDate>Sun, 29 Nov 2026 18:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/projects/mtogo/</guid>
+      <description>A full-stack food delivery platform built by a team of four in three weeks with Java, React, Docker and a full CI/CD pipeline. I ran the server and the DevOps setup, and built the delivery bonus, rating and restaurant management features.</description>
+      
+    </item>
+    
+  </channel>
+</rss>

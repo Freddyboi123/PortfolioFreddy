@@ -107,3 +107,23 @@ html.dark .course--sky { --course: #8dbad6; }
 #single_header h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.05; }
 article[class*="course--"] details > summary { background: var(--course-art); color: var(--course-art-ink); }
 .blog-subheading + .post-list { border-top: 0; }
+/* Projects list and project pages */
+.project-cards { display: grid; gap: 28px; }
+.project-card { display: grid; grid-template-columns: 55% 1fr; gap: 40px; align-items: center; padding: 28px 0; border-top: 1px solid var(--portfolio-line); color: var(--portfolio-ink); text-decoration: none; }
+.project-card:last-child { border-bottom: 1px solid var(--portfolio-line); }
+.project-card-img { width: 100%; height: auto; border: 1px solid var(--portfolio-line); border-radius: 6px; transition: transform .3s; }
+.project-card:hover .project-card-img { transform: scale(1.015); }
+.project-card-copy { display: flex; flex-direction: column; gap: 12px; }
+.project-card-meta { color: var(--portfolio-muted); font: 500 .68rem 'DM Mono', monospace; letter-spacing: .06em; text-transform: uppercase; }
+.project-card-copy > strong { font-size: 2rem; font-weight: 500; letter-spacing: -.04em; line-height: 1.1; }
+.project-card-desc { color: var(--portfolio-muted); line-height: 1.6; }
+.project-card-link { font-weight: 700; }
+.project-card-link span, .project-card:hover strong { color: var(--portfolio-accent); }
+@media (max-width: 720px) { .project-card { grid-template-columns: 1fr; gap: 20px; } }
+.project-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin: 28px 0; border: 1px solid rgb(var(--color-neutral-300)); background: rgb(var(--color-neutral-300)); border-radius: 6px; overflow: hidden; }
+html.dark .project-facts { border-color: rgb(var(--color-neutral-700)); background: rgb(var(--color-neutral-700)); }
+.project-facts > div { padding: 14px 16px; background: var(--portfolio-paper); }
+.project-facts span { display: block; color: var(--portfolio-muted); font: 500 .62rem 'DM Mono', monospace; letter-spacing: .06em; text-transform: uppercase; }
+.project-facts strong { display: block; margin-top: 4px; font-size: 1.05rem; }
+.article-content .tab__container { margin-top: 2rem; }
+@media (max-width: 720px) { .project-facts { grid-template-columns: repeat(2, 1fr); } }

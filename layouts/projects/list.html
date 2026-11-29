@@ -1,0 +1,27 @@
+{{ define "main" }}
+  {{/* The Projects page: one large card per project, newest first. */}}
+  <div class="blog-list">
+    <header class="blog-header">
+      <p class="blog-kicker">Projects</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Content }}<div class="blog-intro">{{ . }}</div>{{ end }}
+    </header>
+    <div class="project-cards">
+      {{ range .Pages.ByDate.Reverse }}
+        <a class="project-card" href="{{ .RelPermalink }}">
+          {{ with .Resources.GetMatch (.Params.cardImage | default "screenshot.*") }}
+            {{ $img := .Fill "1100x690 Top webp q80" }}
+            <img class="project-card-img" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="Screenshot of {{ $.Title }}" loading="lazy">
+          {{ end }}
+          <span class="project-card-copy">
+            {{ with .Params.kicker }}<span class="project-card-meta">{{ . }}</span>{{ end }}
+            <strong>{{ .Title }}</strong>
+            {{ with .Summary }}<span class="project-card-desc">{{ . | plainify }}</span>{{ end }}
+            {{ with .Params.tech }}<span class="portfolio-tags">{{ range . }}<span>{{ . }}</span>{{ end }}</span>{{ end }}
+            <span class="project-card-link">Read about the project <span aria-hidden="true">↗</span></span>
+          </span>
+        </a>
+      {{ end }}
+    </div>
+  </div>
+{{ end }}

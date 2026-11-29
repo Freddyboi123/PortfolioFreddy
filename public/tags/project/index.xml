@@ -7,7 +7,7 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 </copyright>
-    <lastBuildDate>Mon, 21 Sep 2026 16:00:00 +0200</lastBuildDate><atom:link href="http://localhost:1313/tags/project/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 29 Nov 2026 18:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/project/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Week 37: Scrum Project Kickoff</title>
@@ -46,6 +46,16 @@
       
       <guid>http://localhost:1313/posts/sys/week-39/</guid>
       <description>Second Sprint Review and Planning, and a deeper look at how we work: retrospectives, velocity, the Scrum board, backlogs, pull requests, acceptance criteria and sprint goals.</description>
+      
+    </item>
+    
+    <item>
+      <title>MTOGO: a food delivery platform</title>
+      <link>http://localhost:1313/projects/mtogo/</link>
+      <pubDate>Sun, 29 Nov 2026 18:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/projects/mtogo/</guid>
+      <description>A full-stack food delivery platform built by a team of four in three weeks with Java, React, Docker and a full CI/CD pipeline. I ran the server and the DevOps setup, and built the delivery bonus, rating and restaurant management features.</description>
       
     </item>
     

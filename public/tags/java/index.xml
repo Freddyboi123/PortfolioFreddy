@@ -7,7 +7,7 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 </copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 17:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/java/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 29 Nov 2026 18:00:00 +0100</lastBuildDate><atom:link href="http://localhost:1313/tags/java/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Bubble Sort: swapping neighbours, with early exit</title>
@@ -126,6 +126,16 @@
       
       <guid>http://localhost:1313/posts/advanced-programming/kompleksitet/queues/</guid>
       <description>How I timed offer, poll, push and pop on a PriorityQueue and an ArrayDeque with 500,000 elements, filled in the worst-case order for the heap, and how the results show O(log n) vs O(1).</description>
+      
+    </item>
+    
+    <item>
+      <title>MTOGO: a food delivery platform</title>
+      <link>http://localhost:1313/projects/mtogo/</link>
+      <pubDate>Sun, 29 Nov 2026 18:00:00 +0100</pubDate>
+      
+      <guid>http://localhost:1313/projects/mtogo/</guid>
+      <description>A full-stack food delivery platform built by a team of four in three weeks with Java, React, Docker and a full CI/CD pipeline. I ran the server and the DevOps setup, and built the delivery bonus, rating and restaurant management features.</description>
       
     </item>
     

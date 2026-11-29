@@ -1,0 +1,1638 @@
+<!doctype html>
+<html
+  lang="en"
+  dir="ltr"
+  class="scroll-smooth"
+  data-default-appearance="dark"
+  data-auto-appearance="false"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  
+    <meta http-equiv="content-language" content="en">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="theme-color">
+
+  
+  
+    <title>MTOGO: a food delivery platform &middot; Frederik</title>
+    <meta name="title" content="MTOGO: a food delivery platform &middot; Frederik">
+  
+
+  
+  
+  
+  
+  
+    
+  
+    
+  
+    
+  
+  
+    <meta name="description" content="A full-stack food delivery platform built by a team of four in three weeks with Java, React, Docker and a full CI/CD pipeline. I ran the server and the DevOps setup, and built the delivery bonus, rating and restaurant management features.">
+  
+  
+    <meta name="keywords" content="Project,MTOGO,DevOps,Kanban,Java,React,Docker,CI/CD,">
+  
+  
+  
+  <link rel="canonical" href="http://localhost:1313/projects/mtogo/">
+  
+  
+
+  
+  
+  
+
+  
+  <meta property="og:url" content="http://localhost:1313/projects/mtogo/">
+	<meta property="og:site_name" content="Frederik">
+	<meta property="og:title" content="MTOGO: a food delivery platform">
+	<meta property="og:description" content="A full-stack food delivery platform built by a team of four in three weeks with Java, React, Docker and a full CI/CD pipeline. I ran the server and the DevOps setup, and built the delivery bonus, rating and restaurant management features.">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="projects">
+		<meta property="article:published_time" content="2026-11-29T18:00:00+01:00">
+		<meta property="article:modified_time" content="2026-11-29T18:00:00+01:00">
+		<meta property="article:tag" content="Project">
+		<meta property="article:tag" content="MTOGO">
+		<meta property="article:tag" content="DevOps">
+		<meta property="article:tag" content="Kanban">
+		<meta property="article:tag" content="Java">
+		<meta property="article:tag" content="React">
+
+  
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="MTOGO: a food delivery platform">
+	<meta name="twitter:description" content="A full-stack food delivery platform built by a team of four in three weeks with Java, React, Docker and a full CI/CD pipeline. I ran the server and the DevOps setup, and built the delivery bonus, rating and restaurant management features.">
+
+  
+  
+  
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+  
+
+  
+
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+    
+  
+  
+  <link
+    type="text/css"
+    rel="stylesheet"
+    href="/css/main.bundle.min.f33b19fb941a0c10b9998962675fdd04e330ddf7e28e4cd8edbcb054fff03b4208aedb00b5a1f3abc72c34873c84c6abce25f47c41647b24980ecb7307c6c1ff.css"
+    integrity="sha512-8zsZ&#43;5QaDBC5mYliZ1/dBOMw3ffijkzY7bywVP/wO0IIrtsAtaHzq8csNIc8hMarziX0fEFkeySYDstzB8bB/w==">
+
+  
+  
+  <script
+    type="text/javascript"
+    src="/js/appearance.min.764f412f07ea715415e9123a5eb5f355429502d0b760146b9bcab854bc50829dee14488594acd935dfcdc6a0fe7e6d14d7bee914ebb9272b251aa238cb52c4dd.js"
+    integrity="sha512-dk9BLwfqcVQV6RI6XrXzVUKVAtC3YBRrm8q4VLxQgp3uFEiFlKzZNd/NxqD&#43;fm0U177pFOu5JyslGqI4y1LE3Q=="></script>
+  
+
+
+  
+  
+  
+  
+  
+  
+    
+    <script defer src="/lib/zoom/zoom.min.umd.b4b722fcb5d42f34f52b30a92f3521b69f403ca9d96d0d6179eb537cb870f5d83fdf1fe836688d95d5c99fefbda4170487711006e56051fa67ea00da10521721.js" integrity="sha512-tLci/LXULzT1KzCpLzUhtp9APKnZbQ1heetTfLhw9dg/3x/oNmiNldXJn&#43;&#43;9pBcEh3EQBuVgUfpn6gDaEFIXIQ=="></script>
+    
+    <script defer src="/js/medium-zoom.7f76d937fbb793f3703fedc60ee1e6345259cf2ada403d1876b806fffeaeb2ba6fc594eaccad75c96d5d2425e9fb833748bf1221b4d90d3cf78cf073e104f814.js" integrity="sha512-f3bZN/u3k/NwP&#43;3GDuHmNFJZzyraQD0YdrgG//6usrpvxZTqzK11yW1dJCXp&#43;4M3SL8SIbTZDTz3jPBz4QT4FA=="></script>
+  
+  
+  
+  
+
+  
+  
+  
+    
+  
+  
+    
+    
+    
+  
+  
+  
+  
+  
+  
+  
+  
+    
+    <script
+      defer
+      type="text/javascript"
+      id="script-bundle"
+      src="/js/main.bundle.min.99f39627b4e89544b263cce4eca1b0e27f7d2939c95ac76fec7aec92b4e87de1bffe6eefa8e2987b505891dfecefa32982e737fbe32233fc3e8d63b934da501b.js"
+      integrity="sha512-mfOWJ7TolUSyY8zk7KGw4n99KTnJWsdv7HrskrTofeG//m7vqOKYe1BYkd/s76Mpguc3&#43;&#43;MiM/w&#43;jWO5NNpQGw=="
+      data-copy="Copy"
+      data-copied="Copied"></script>
+  
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+  
+  
+    <script src="/js/shortcodes/tabs.min.b9b8a6b2cf6c81163025e44a18c0ccce600efe2dfc29d2d11515fe41b8e1e8e00896759b9e55eab7032ab15d1bec124c32e8996685e563de84ad243eb61ec236.js" integrity="sha512-ubimss9sgRYwJeRKGMDMzmAO/i38KdLRFRX&#43;Qbjh6OAIlnWbnlXqtwMqsV0b7BJMMuiZZoXlY96ErSQ&#43;th7CNg==" crossorigin="anonymous"></script>
+  
+
+
+
+
+
+
+
+
+  
+  
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+  
+
+  
+  <script type="application/ld+json">
+  [{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "articleSection": "Projects",
+    "name": "MTOGO: a food delivery platform",
+    "headline": "MTOGO: a food delivery platform",
+    "description": "A full-stack food delivery platform built by a team of four in three weeks with Java, React, Docker and a full CI\/CD pipeline. I ran the server and the DevOps setup, and built the delivery bonus, rating and restaurant management features.",
+    "inLanguage": "en",
+    "url" : "http://localhost:1313/projects/mtogo/",
+    "author" : {
+      "@type": "Person",
+      "name": ""
+    },
+    "copyrightYear": "2026",
+    "dateCreated": "2026-11-29T18:00:00\u002b01:00",
+    "datePublished": "2026-11-29T18:00:00\u002b01:00",
+    
+    "dateModified": "2026-11-29T18:00:00\u002b01:00",
+    
+    "keywords": ["Project","MTOGO","DevOps","Kanban","Java","React","Docker","CI/CD"],
+    
+    "mainEntityOfPage": "http://localhost:1313/projects/mtogo/",
+    "wordCount":  2612 
+  }]
+  </script>
+
+
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+</head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <body class="flex flex-col h-screen m-auto leading-7 max-w-7xl px-6 sm:px-14 md:px-24 lg:px-32 text-lg bg-neutral text-neutral-900 dark:bg-neutral-800 dark:text-neutral bf-scrollbar">
+    <div id="the-top" class="absolute flex self-center">
+      <a
+        class="px-3 py-1 text-sm -translate-y-8 rounded-b-lg bg-primary-200 focus:translate-y-0 dark:bg-neutral-600"
+        href="#main-content">
+        <span class="font-bold text-primary-600 pe-2 dark:text-primary-400">&darr;</span>
+        Skip to main content
+      </a>
+    </div>
+    <header>
+      
+      
+        <div class="main-menu flex items-center w-full gap-2 p-1 pl-0">
+  
+  
+    
+      <a href="/" class="text-base font-medium truncate min-w-0 shrink">
+        Go to main page
+      </a>
+    
+  
+  <div class="flex items-center ms-auto">
+    <div class="hidden md:flex">
+      <nav aria-label="Main menu" class="flex items-center gap-x-5 h-12">
+  
+    
+      
+  
+    <a
+      href="/posts/"
+      
+      class="flex items-center bf-icon-color-hover"
+      aria-label="Blog"
+      title="">
+      
+      
+        <span class="text-sm font-medium break-normal">
+          Blog
+        </span>
+      
+    </a>
+  
+
+    
+      
+  
+    <a
+      href="/projects/"
+      
+      class="flex items-center bf-icon-color-hover"
+      aria-label="Projects"
+      title="">
+      
+      
+        <span class="text-sm font-medium break-normal">
+          Projects
+        </span>
+      
+    </a>
+  
+
+    
+  
+
+  
+
+  
+
+  
+    <div class="flex items-center">
+      <button
+        id="appearance-switcher"
+        aria-label="Switch to dark appearance"
+        type="button"
+        class="text-sm bf-icon-color-hover"
+        title="Switch to dark appearance">
+        <div class="flex items-center justify-center dark:hidden">
+          <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M32 256c0-123.8 100.3-224 223.8-224c11.36 0 29.7 1.668 40.9 3.746c9.616 1.777 11.75 14.63 3.279 19.44C245 86.5 211.2 144.6 211.2 207.8c0 109.7 99.71 193 208.3 172.3c9.561-1.805 16.28 9.324 10.11 16.95C387.9 448.6 324.8 480 255.8 480C132.1 480 32 379.6 32 256z"/></svg>
+</span>
+        </div>
+        <div class="items-center justify-center hidden dark:flex">
+          <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 159.1c-53.02 0-95.1 42.98-95.1 95.1S202.1 351.1 256 351.1s95.1-42.98 95.1-95.1S309 159.1 256 159.1zM509.3 347L446.1 255.1l63.15-91.01c6.332-9.125 1.104-21.74-9.826-23.72l-109-19.7l-19.7-109c-1.975-10.93-14.59-16.16-23.72-9.824L256 65.89L164.1 2.736c-9.125-6.332-21.74-1.107-23.72 9.824L121.6 121.6L12.56 141.3C1.633 143.2-3.596 155.9 2.736 164.1L65.89 256l-63.15 91.01c-6.332 9.125-1.105 21.74 9.824 23.72l109 19.7l19.7 109c1.975 10.93 14.59 16.16 23.72 9.824L256 446.1l91.01 63.15c9.127 6.334 21.75 1.107 23.72-9.822l19.7-109l109-19.7C510.4 368.8 515.6 356.1 509.3 347zM256 383.1c-70.69 0-127.1-57.31-127.1-127.1c0-70.69 57.31-127.1 127.1-127.1s127.1 57.3 127.1 127.1C383.1 326.7 326.7 383.1 256 383.1z"/></svg>
+</span>
+        </div>
+      </button>
+    </div>
+  
+
+  
+    <button
+      id="search-button"
+      aria-label="Search (/ or ⌘K)"
+      class="flex items-center gap-2 rounded-lg border bf-border-color bf-border-color-hover bg-neutral-100/50 px-2 py-1 text-sm text-neutral-500 transition-colors hover:text-primary-600 dark:bg-neutral-800/50 dark:text-neutral-400 dark:hover:text-primary-400"
+      title="Search (/ or ⌘K)">
+      <span class="relative block icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="search" class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"/></svg>
+</span>
+      <kbd
+        id="search-shortcut-hint"
+        class="pointer-events-none font-sans text-xs text-neutral-500 dark:text-neutral-400"
+        aria-hidden="true">
+        ⌘K
+      </kbd>
+    </button>
+  
+</nav>
+
+
+
+    </div>
+    <div class="flex md:hidden">
+      
+<div class="mobile-header-row mobile-menu-fullscreen relative flex items-center h-14 gap-4">
+  
+
+  
+    <button
+      id="appearance-switcher-mobile"
+      type="button"
+      aria-label="Switch to dark appearance"
+      title="Switch to dark appearance"
+      class="flex items-center justify-center text-neutral-900 hover:text-primary-600 dark:text-neutral-200 dark:hover:text-primary-400">
+      <div class="dark:hidden">
+        <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M32 256c0-123.8 100.3-224 223.8-224c11.36 0 29.7 1.668 40.9 3.746c9.616 1.777 11.75 14.63 3.279 19.44C245 86.5 211.2 144.6 211.2 207.8c0 109.7 99.71 193 208.3 172.3c9.561-1.805 16.28 9.324 10.11 16.95C387.9 448.6 324.8 480 255.8 480C132.1 480 32 379.6 32 256z"/></svg>
+</span>
+      </div>
+      <div class="hidden dark:block">
+        <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 159.1c-53.02 0-95.1 42.98-95.1 95.1S202.1 351.1 256 351.1s95.1-42.98 95.1-95.1S309 159.1 256 159.1zM509.3 347L446.1 255.1l63.15-91.01c6.332-9.125 1.104-21.74-9.826-23.72l-109-19.7l-19.7-109c-1.975-10.93-14.59-16.16-23.72-9.824L256 65.89L164.1 2.736c-9.125-6.332-21.74-1.107-23.72 9.824L121.6 121.6L12.56 141.3C1.633 143.2-3.596 155.9 2.736 164.1L65.89 256l-63.15 91.01c-6.332 9.125-1.105 21.74 9.824 23.72l109 19.7l19.7 109c1.975 10.93 14.59 16.16 23.72 9.824L256 446.1l91.01 63.15c9.127 6.334 21.75 1.107 23.72-9.822l19.7-109l109-19.7C510.4 368.8 515.6 356.1 509.3 347zM256 383.1c-70.69 0-127.1-57.31-127.1-127.1c0-70.69 57.31-127.1 127.1-127.1s127.1 57.3 127.1 127.1C383.1 326.7 326.7 383.1 256 383.1z"/></svg>
+</span>
+      </div>
+    </button>
+  
+
+  
+    <button
+      id="search-button-mobile"
+      aria-label="Search (/ or ⌘K)"
+      class="flex items-center justify-center bf-icon-color-hover"
+      title="Search (/ or ⌘K)">
+      <span class="relative block icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="search" class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"/></svg>
+</span>
+    </button>
+  
+
+  
+    <input type="checkbox" id="mobile-menu-toggle" autocomplete="off" class="hidden peer">
+    <label
+      for="mobile-menu-toggle"
+      tabindex="0"
+      role="button"
+      aria-expanded="false"
+      aria-controls="mobile-menu-dialog"
+      aria-label="Main menu"
+      class="flex items-center justify-center cursor-pointer bf-icon-color-hover">
+      <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M0 96C0 78.33 14.33 64 32 64H416C433.7 64 448 78.33 448 96C448 113.7 433.7 128 416 128H32C14.33 128 0 113.7 0 96zM0 256C0 238.3 14.33 224 32 224H416C433.7 224 448 238.3 448 256C448 273.7 433.7 288 416 288H32C14.33 288 0 273.7 0 256zM416 448H32C14.33 448 0 433.7 0 416C0 398.3 14.33 384 32 384H416C433.7 384 448 398.3 448 416C448 433.7 433.7 448 416 448z"/></svg>
+</span>
+    </label>
+
+    <div
+      id="mobile-menu-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Main menu"
+      style="scrollbar-gutter: stable;"
+      class="z-50 invisible overflow-y-auto opacity-0 transition-[opacity,visibility] duration-300 peer-checked:visible peer-checked:opacity-100
+      
+        fixed inset-0 px-6 py-20 bg-neutral-50/97 dark:bg-neutral-900/99
+      
+      bf-scrollbar">
+      <label
+        for="mobile-menu-toggle"
+        tabindex="0"
+        role="button"
+        aria-expanded="false"
+        aria-controls="mobile-menu-dialog"
+        class="fixed end-8 top-5 z-50 h-12 w-12 rounded-full flex items-center justify-center cursor-pointer select-none bf-icon-color-hover border bf-border-color bf-border-color-hover bg-neutral-50 dark:bg-neutral-900">
+        <span class="sr-only">Close menu</span>
+        <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path fill="currentColor" d="M310.6 361.4c12.5 12.5 12.5 32.75 0 45.25C304.4 412.9 296.2 416 288 416s-16.38-3.125-22.62-9.375L160 301.3L54.63 406.6C48.38 412.9 40.19 416 32 416S15.63 412.9 9.375 406.6c-12.5-12.5-12.5-32.75 0-45.25l105.4-105.4L9.375 150.6c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L160 210.8l105.4-105.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-105.4 105.4L310.6 361.4z"/></svg>
+</span>
+      </label>
+      <nav
+        aria-label="Mobile menu"
+        class="mx-auto max-w-md space-y-6">
+        
+  
+    
+    <div class="px-2">
+      <div class="flex items-center gap-4">
+        <a
+          href="/posts/"
+          aria-label="Blog"
+          
+          class="flex grow items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+          
+          <span title="" class="text-2xl font-bold tracking-tight">
+            Blog
+          </span>
+        </a>
+        
+      </div>
+
+      
+    </div>
+  
+    
+    <div class="px-2">
+      <div class="flex items-center gap-4">
+        <a
+          href="/projects/"
+          aria-label="Projects"
+          
+          class="flex grow items-center gap-4 group bf-icon-color-hover text-neutral-700 dark:text-neutral-200">
+          
+          <span title="" class="text-2xl font-bold tracking-tight">
+            Projects
+          </span>
+        </a>
+        
+      </div>
+
+      
+    </div>
+  
+
+        
+  
+
+        
+  
+
+      </nav>
+    </div>
+  
+</div>
+
+
+
+
+
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+      
+    </header>
+    <div class="relative flex flex-col grow">
+      <main id="main-content" class="grow">
+        
+  
+  
+  
+  
+  <article>
+    
+    
+
+    
+    <header id="single_header" class="mt-5 max-w-prose">
+      
+        <ol class="text-sm text-neutral-500 dark:text-neutral-400 print:hidden">
+  
+  
+    
+  
+    
+  
+  <li class="hidden">
+    <a class="hover:underline decoration-neutral-300 dark:underline-neutral-600" href="/"
+      >Frederik</a
+    ><span class="px-1 text-primary-500">/</span>
+  </li>
+
+  
+  <li class="inline">
+    <a class="hover:underline decoration-neutral-300 dark:underline-neutral-600" href="/projects/"
+      >Projects</a
+    ><span class="px-1 text-primary-500">/</span>
+  </li>
+
+  
+  <li class="hidden">
+    <a class="hover:underline decoration-neutral-300 dark:underline-neutral-600" href="/projects/mtogo/"
+      >MTOGO: a food delivery platform</a
+    ><span class="px-1 text-primary-500">/</span>
+  </li>
+
+</ol>
+
+
+      
+      <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
+        MTOGO: a food delivery platform
+      </h1>
+      <div class="mt-1 mb-6 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
+        
+
+
+
+
+
+  
+  
+
+
+
+  
+
+  
+  
+  
+    
+  
+
+  
+
+  
+    
+  
+
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  <div class="flex flex-row flex-wrap items-center">
+    
+    
+      <time datetime="2026-11-29T18:00:00&#43;01:00">29 November 2026</time><span class="px-2 text-primary-500">&middot;</span><span>2612 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">13 mins</span>
+    
+
+    
+    
+  </div>
+
+  
+
+  
+  
+
+
+      </div>
+      
+        
+  
+  
+  
+  
+  
+  
+
+  
+
+  
+    
+      
+      
+<div class="flex author">
+  
+  <div class="place-self-center">
+    
+    
+    <div class="text-2xl sm:text-lg">
+</div>
+  </div>
+</div>
+
+    
+  
+
+  
+    <div class="mb-5"></div>
+  
+
+      
+    </header>
+
+    
+    <section class="flex flex-col max-w-full mt-0 prose dark:prose-invert lg:flex-row">
+      
+      
+      
+      
+      
+
+
+      <div class="min-w-0 min-h-0 max-w-fit">
+        
+
+        <div class="article-content max-w-prose mb-20">
+          <p>MTOGO is a food delivery platform where customers order food from local restaurants, restaurants manage their own menus, and delivery agents pick up and deliver the orders. Four of us built it in three weeks as the group project in the <strong>Kanban and DevOps</strong> course. It runs in production, and every merge to <code>main</code> is tested and deployed automatically.</p>
+<div class="project-facts">
+  <div><span>My role</span><strong>DevOps &amp; full-stack developer</strong></div>
+  <div><span>Team</span><strong>4 developers</strong></div>
+  <div><span>Period</span><strong>10–29 Nov 2026</strong></div>
+  <div><span>My work</span><strong>30 issues · 23 pull requests</strong></div>
+</div>
+<p><strong>Live site:</strong> <a href="https://mtogo.roneu.dk"  target="_blank" rel="noreferrer">mtogo.roneu.dk</a> · <strong>API:</strong> <a href="https://mtogo.api.roneu.dk/api/health"  target="_blank" rel="noreferrer">mtogo.api.roneu.dk</a> · <strong>Code:</strong> <a href="https://github.com/Freddyboi123/MTOGO"  target="_blank" rel="noreferrer">github.com/Freddyboi123/MTOGO</a> · <strong>Kanban board:</strong> <a href="https://github.com/users/Freddyboi123/projects/1"  target="_blank" rel="noreferrer">GitHub Projects</a></p>
+<figure><img
+    class="my-0 rounded-md"
+    loading="lazy"
+    decoding="async"
+    fetchpriority="auto"
+    alt="The MTOGO front page in Danish, with an address search, cuisine filters and a restaurant search"
+    width="1440"
+    height="900"
+    src="/projects/mtogo/screenshot_hu_84b4b859f2db01c0.png"
+    srcset="/projects/mtogo/screenshot_hu_84b4b859f2db01c0.png 800w, /projects/mtogo/screenshot_hu_5a9cbc4134acb9ab.png 1280w"
+    sizes="(min-width: 768px) 50vw, 65vw"
+    data-zoom-src="/projects/mtogo/screenshot.png"></figure>
+<div
+  class="tab__container w-full"
+  
+  >
+  <div class="tab__nav" role="tablist">
+    <div class="flex flex-wrap gap-1"><button
+          class="tab__button px-3 py-2 text-sm font-semibold border-b-2 border-transparent rounded-t-md hover:bg-neutral-200 dark:hover:bg-neutral-700 tab--active"
+          role="tab"
+          aria-selected="true"
+          data-tab-index="0"
+          data-tab-label="Summary">
+          <span class="flex items-center gap-1">
+            
+            Summary
+          </span>
+        </button><button
+          class="tab__button px-3 py-2 text-sm font-semibold border-b-2 border-transparent rounded-t-md hover:bg-neutral-200 dark:hover:bg-neutral-700 "
+          role="tab"
+          aria-selected="false"
+          data-tab-index="1"
+          data-tab-label="Features">
+          <span class="flex items-center gap-1">
+            
+            Features
+          </span>
+        </button><button
+          class="tab__button px-3 py-2 text-sm font-semibold border-b-2 border-transparent rounded-t-md hover:bg-neutral-200 dark:hover:bg-neutral-700 "
+          role="tab"
+          aria-selected="false"
+          data-tab-index="2"
+          data-tab-label="My responsibilities">
+          <span class="flex items-center gap-1">
+            
+            My responsibilities
+          </span>
+        </button><button
+          class="tab__button px-3 py-2 text-sm font-semibold border-b-2 border-transparent rounded-t-md hover:bg-neutral-200 dark:hover:bg-neutral-700 "
+          role="tab"
+          aria-selected="false"
+          data-tab-index="3"
+          data-tab-label="Tech stack">
+          <span class="flex items-center gap-1">
+            
+            Tech stack
+          </span>
+        </button><button
+          class="tab__button px-3 py-2 text-sm font-semibold border-b-2 border-transparent rounded-t-md hover:bg-neutral-200 dark:hover:bg-neutral-700 "
+          role="tab"
+          aria-selected="false"
+          data-tab-index="4"
+          data-tab-label="How we worked">
+          <span class="flex items-center gap-1">
+            
+            How we worked
+          </span>
+        </button><button
+          class="tab__button px-3 py-2 text-sm font-semibold border-b-2 border-transparent rounded-t-md hover:bg-neutral-200 dark:hover:bg-neutral-700 "
+          role="tab"
+          aria-selected="false"
+          data-tab-index="5"
+          data-tab-label="Challenges &amp; learnings">
+          <span class="flex items-center gap-1">
+            
+            Challenges &amp; learnings
+          </span>
+        </button></div>
+  </div>
+  <div class="tab__content mt-4"><div class="tab__panel tab--active" data-tab-index="0">
+        
+<h3 class="relative group">The case
+    <div id="the-case" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#the-case" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<p>MTOGO is a fictional company that wants a platform for three kinds of users, plus its own management:</p>
+<ul>
+<li><strong>Customers</strong> create an account, browse restaurants and menus, order, follow the order status and rate the food, the experience and the delivery agent afterwards.</li>
+<li><strong>Restaurants</strong> apply to join, and once approved they manage their own restaurant and menu. MTOGO takes a commission that falls from 6% on small orders to 3% on orders over 1,000 DKK.</li>
+<li><strong>Delivery agents</strong> apply to drive, see the available orders, accept them, report time estimates and status, and earn <strong>performance-based bonuses</strong> that have to stay financially sustainable for MTOGO.</li>
+<li><strong>Management</strong> has a dashboard of order status, and admins review restaurant and driver applications.</li>
+</ul>
+<p>The whole site is available in Danish and English. Payment is mocked, as the case allows.</p>
+
+<h3 class="relative group">What we delivered
+    <div id="what-we-delivered" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#what-we-delivered" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<ul>
+<li><strong>9 epics and more than 30 user stories</strong>, from browsing restaurants to becoming a delivery agent.</li>
+<li>A <strong>Java REST API</strong> and a <strong>React</strong> web app, each running in its own Docker container on a DigitalOcean server behind HTTPS.</li>
+<li>A <strong>CI/CD pipeline</strong>: every pull request is built and tested, and every merge to <code>main</code> is deployed and smoke-tested automatically.</li>
+<li><strong>Around 300 backend tests</strong>, frontend unit and contract tests, Playwright end-to-end tests and smoke tests against production. The build fails if backend line coverage drops below 60%.</li>
+<li><strong>Monitoring</strong> with Prometheus and Grafana, and <strong>feature flags</strong> so unfinished work can be merged without being shown to users.</li>
+</ul>
+
+<h3 class="relative group">By the numbers
+    <div id="by-the-numbers" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#by-the-numbers" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<table>
+	<thead>
+			<tr>
+					<th></th>
+					<th></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Commits</td>
+					<td>310</td>
+			</tr>
+			<tr>
+					<td>Issues on the board</td>
+					<td>123 (epics, user stories, tech stories and bugs)</td>
+			</tr>
+			<tr>
+					<td>Pull requests</td>
+					<td>90, each reviewed by a teammate before merging</td>
+			</tr>
+			<tr>
+					<td>Backend tests</td>
+					<td>~300 JUnit tests</td>
+			</tr>
+			<tr>
+					<td>Line coverage</td>
+					<td>66% when the minimum was raised to 60%</td>
+			</tr>
+	</tbody>
+</table>
+
+      </div><div class="tab__panel " data-tab-index="1">
+        <p>MTOGO has <strong>five user roles</strong>, plus visitors who aren&rsquo;t logged in. Each role sees its own pages, and the API checks the role on every request (JWT tokens with roles). A user can have more than one role. For example, a customer who is approved as a restaurant owner keeps the customer role too.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Role</th>
+					<th>Who</th>
+					<th>Main page</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Visitor</strong></td>
+					<td>anyone, not logged in</td>
+					<td>front page, restaurant list and menus</td>
+			</tr>
+			<tr>
+					<td><strong>Customer</strong></td>
+					<td>anyone who signs up</td>
+					<td>ordering, order history and profile</td>
+			</tr>
+			<tr>
+					<td><strong>Restaurant owner</strong></td>
+					<td>a customer whose restaurant application was approved</td>
+					<td>restaurant panel</td>
+			</tr>
+			<tr>
+					<td><strong>Delivery agent</strong></td>
+					<td>a customer whose driver application was approved</td>
+					<td>delivery panel</td>
+			</tr>
+			<tr>
+					<td><strong>Admin</strong></td>
+					<td>MTOGO staff</td>
+					<td>admin panel</td>
+			</tr>
+			<tr>
+					<td><strong>Management</strong></td>
+					<td>MTOGO&rsquo;s owners</td>
+					<td>management dashboard</td>
+			</tr>
+	</tbody>
+</table>
+
+<h3 class="relative group">Everyone
+    <div id="everyone" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#everyone" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<ul>
+<li><strong>Browse restaurants</strong> without an account: search by name, filter by cuisine (pizza, burger, sushi, Asian, Indian and more), and enter a delivery address to see only the restaurants within 10 km, sorted by distance.</li>
+<li><strong>See every menu</strong> with categories, descriptions and prices before ordering.</li>
+<li><strong>Danish or English</strong>: switch language at any time, and dates and prices follow the language.</li>
+</ul>
+
+<h3 class="relative group">Customers
+    <div id="customers" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#customers" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<ul>
+<li><strong>Sign up</strong> with email verification, log in, and reset a forgotten password by email.</li>
+<li><strong>Basket and ordering</strong>: put dishes in a basket and place the order. Payment is mocked, as the case allows.</li>
+<li><strong>Follow the order</strong>: the order history updates the status by itself every 30 seconds, from received to delivered.</li>
+<li><strong>Rate the order</strong> once it is delivered: the food, the overall experience and the delivery agent, each from 1 to 5, with an optional comment. Each order can be rated once.</li>
+<li><strong>Apply to become a restaurant owner or a delivery agent</strong> from the profile page, and follow the application&rsquo;s status there.</li>
+</ul>
+
+<h3 class="relative group">Becoming a restaurant: apply, then approved or rejected
+    <div id="becoming-a-restaurant-apply-then-approved-or-rejected" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#becoming-a-restaurant-apply-then-approved-or-rejected" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<p>A restaurant isn&rsquo;t just created. It goes through an application that MTOGO staff decide on:</p>
+<ol>
+<li><strong>The customer applies</strong> with the restaurant&rsquo;s name, cuisine, address and description.</li>
+<li><strong>An admin reviews</strong> the application in the admin panel and makes one of three decisions:
+<ul>
+<li><strong>Approve</strong>: the restaurant is created and the applicant gets the <em>restaurant owner</em> role.</li>
+<li><strong>Reject</strong>: with an optional message to the applicant explaining why.</li>
+<li><strong>Request more information</strong>: the admin writes what is missing, and the applicant can <strong>change the application and send it again</strong>.</li>
+</ul>
+</li>
+<li><strong>The applicant gets an email</strong> on every status change.</li>
+</ol>
+<p>Applying to become a <strong>delivery agent</strong> follows the same flow. An approved applicant gets the <em>delivery agent</em> role and the delivery panel. Admins can also <strong>ban</strong> an applicant.</p>
+
+<h3 class="relative group">Restaurant owners
+    <div id="restaurant-owners" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#restaurant-owners" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<ul>
+<li><strong>Edit the restaurant</strong>: name, cuisine, description and phone number. The address is locked after approval, because it decides the delivery area.</li>
+<li><strong>Build the menu</strong>: create categories (e.g. <em>Pizzas</em>, <em>Drinks</em>) and add dishes with name, description and price.</li>
+<li><strong>Live menu updates</strong>: change a price, rename a dish or mark it <strong>sold out</strong>. The change is saved at once, and customers see it the next time they open the menu. There&rsquo;s no deploy and nobody at MTOGO has to approve it, because restaurants manage their own menus.</li>
+<li><strong>Show or hide the restaurant</strong>, for example while the menu is being built.</li>
+<li><strong>Receive orders</strong> and update their status as the kitchen works on them.</li>
+</ul>
+
+<h3 class="relative group">Delivery agents
+    <div id="delivery-agents" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#delivery-agents" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<ul>
+<li><strong>See the available orders</strong> and <strong>accept</strong> one.</li>
+<li><strong>Report progress</strong> step by step: on the way to pick up, picked up, delivered. They also give the customer a <strong>time estimate</strong>.</li>
+<li><strong>Earn bonuses</strong> on every delivery: 1% of the order value excluding VAT (capped at half of MTOGO&rsquo;s commission), plus <strong>10 DKK</strong> for deliveries before 08:00 or after 22:00 and <strong>5 DKK</strong> for a 5-star rating.</li>
+<li><strong>Bonus overview</strong>: every bonus in a month with its reason and the month&rsquo;s total, with navigation back through earlier months.</li>
+</ul>
+
+<h3 class="relative group">Admins
+    <div id="admins" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#admins" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<ul>
+<li><strong>Review applications</strong> from restaurants and delivery agents, with approve, reject or request more information, and instant feedback in the UI.</li>
+<li><strong>Manage restaurants</strong>: edit, hide, <strong>lock</strong> (with a reason) or delete a restaurant. A locked restaurant can&rsquo;t change its menu.</li>
+<li><strong>Manage delivery agents</strong>: edit, lock, ban or delete.</li>
+<li><strong>See all orders</strong> and assign roles to users.</li>
+</ul>
+
+<h3 class="relative group">Management
+    <div id="management" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#management" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<ul>
+<li><strong>Dashboard of order status</strong>, so MTOGO&rsquo;s owners can see the day&rsquo;s activity at a glance.</li>
+<li><strong>Commission</strong> is calculated on every order, falling from 6% on small orders to 3% on orders over 1,000 DKK.</li>
+</ul>
+
+<h3 class="relative group">Behind the scenes
+    <div id="behind-the-scenes" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#behind-the-scenes" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<ul>
+<li><strong>Feature flags</strong> decide which features are visible, so a half-finished feature can be in production without users seeing it.</li>
+<li><strong>Monitoring</strong>: every request is measured, and a Grafana dashboard shows traffic, response times and errors.</li>
+</ul>
+
+      </div><div class="tab__panel " data-tab-index="2">
+        <p>On the Kanban board, I was assigned <strong>30 issues</strong> and opened <strong>23 pull requests</strong>. My work fell into two areas.</p>
+
+<h3 class="relative group">1. Server, deployment and DevOps
+    <div id="1-server-deployment-and-devops" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#1-server-deployment-and-devops" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<p>I owned the infrastructure. The team agreed early on that I would handle the server, so setup and deployment issues went to me.</p>
+<table>
+	<thead>
+			<tr>
+					<th>Issue</th>
+					<th>What I did</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/18"  target="_blank" rel="noreferrer">#18</a>, <a href="https://github.com/Freddyboi123/MTOGO/issues/17"  target="_blank" rel="noreferrer">#17</a></td>
+					<td>Set up the <strong>DigitalOcean server</strong>, file access for the team and a <strong>PostgreSQL</strong> database the team could connect to remotely</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/19"  target="_blank" rel="noreferrer">#19</a>, <a href="https://github.com/Freddyboi123/MTOGO/issues/48"  target="_blank" rel="noreferrer">#48</a></td>
+					<td>First deployment of the backend, then the frontend, as Docker containers behind a <strong>Caddy</strong> reverse proxy with HTTPS</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/22"  target="_blank" rel="noreferrer">#22</a></td>
+					<td><strong>CD pipeline</strong>: GitHub Actions builds and tests on every push to <code>main</code>, then pushes Docker images to Docker Hub for the server</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/28"  target="_blank" rel="noreferrer">#28</a></td>
+					<td><strong>Quality gates in CI</strong>: JaCoCo test coverage with a minimum the build must meet, and SpotBugs static analysis, with a summary on every run</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/29"  target="_blank" rel="noreferrer">#29</a></td>
+					<td><strong>Branch protection</strong> on <code>main</code>: no direct pushes, and every merge needs a review and a passing build</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/91"  target="_blank" rel="noreferrer">#91</a>, <a href="https://github.com/Freddyboi123/MTOGO/issues/154"  target="_blank" rel="noreferrer">#154</a></td>
+					<td><strong>Monitoring</strong>: a <code>/metrics</code> endpoint in the backend, Prometheus collecting it, and a Grafana dashboard of requests, response times and errors</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/90"  target="_blank" rel="noreferrer">#90</a>, <a href="https://github.com/Freddyboi123/MTOGO/issues/111"  target="_blank" rel="noreferrer">#111</a></td>
+					<td><strong>Feature flags</strong>: fixed a bug where every flag was off in production, by moving the flags to a committed file</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/133"  target="_blank" rel="noreferrer">#133</a></td>
+					<td>Moved email from Gmail to <strong>Brevo</strong>, because DigitalOcean blocks the usual SMTP ports</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/59"  target="_blank" rel="noreferrer">#59</a>, <a href="https://github.com/Freddyboi123/MTOGO/issues/132"  target="_blank" rel="noreferrer">#132</a></td>
+					<td><strong>Restored the server</strong> after it stopped responding, and fixed server-side issues</td>
+			</tr>
+	</tbody>
+</table>
+
+<h3 class="relative group">2. Features, from database to screen
+    <div id="2-features-from-database-to-screen" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#2-features-from-database-to-screen" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<table>
+	<thead>
+			<tr>
+					<th>Issue</th>
+					<th>Feature</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/62"  target="_blank" rel="noreferrer">Epic 1</a>: <a href="https://github.com/Freddyboi123/MTOGO/issues/67"  target="_blank" rel="noreferrer">US-01</a>, <a href="https://github.com/Freddyboi123/MTOGO/issues/68"  target="_blank" rel="noreferrer">US-02</a></td>
+					<td>Customers can browse the restaurants and see each menu with prices. I owned this epic, including its test data (<a href="https://github.com/Freddyboi123/MTOGO/issues/54"  target="_blank" rel="noreferrer">#54</a>)</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/79"  target="_blank" rel="noreferrer">US-13</a></td>
+					<td><strong>Bonus overview</strong> for delivery agents: every bonus earned in a month, the reason for it and the total, with month navigation</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/80"  target="_blank" rel="noreferrer">US-14</a></td>
+					<td><strong>Extra bonuses</strong>: 10 DKK for deliveries before 08:00 or after 22:00, and 5 DKK for a 5-star rating. Recalculated safely if the customer rates after delivery</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/85"  target="_blank" rel="noreferrer">US-19</a></td>
+					<td><strong>Ratings</strong>: customers rate the food, the experience and the delivery agent from 1 to 5 once the order is delivered, with validation of every rule</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/105"  target="_blank" rel="noreferrer">US-25</a></td>
+					<td><strong>Admin decisions</strong> on restaurant applications: immediate feedback in the UI, and a fix for a bug that crashed the page after every decision</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/199"  target="_blank" rel="noreferrer">#199</a></td>
+					<td><strong>Restaurant owners</strong> can edit their restaurant&rsquo;s details and build its menu from scratch</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/187"  target="_blank" rel="noreferrer">#187</a>, <a href="https://github.com/Freddyboi123/MTOGO/issues/193"  target="_blank" rel="noreferrer">#193</a></td>
+					<td><strong>Concurrency fixes</strong>: driver applications and delivery estimates now run in one transaction with a row lock, so two admins or two requests can&rsquo;t overwrite each other</td>
+			</tr>
+			<tr>
+					<td><a href="https://github.com/Freddyboi123/MTOGO/issues/202"  target="_blank" rel="noreferrer">#202</a></td>
+					<td>Fixed the failing Playwright end-to-end tests</td>
+			</tr>
+	</tbody>
+</table>
+<p>I also wrote the team&rsquo;s first user stories (<a href="https://github.com/Freddyboi123/MTOGO/issues/10"  target="_blank" rel="noreferrer">#10</a>) and created the repository (<a href="https://github.com/Freddyboi123/MTOGO/issues/4"  target="_blank" rel="noreferrer">#4</a>).</p>
+
+      </div><div class="tab__panel " data-tab-index="3">
+        
+<h3 class="relative group">Backend
+    <div id="backend" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#backend" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<table>
+	<thead>
+			<tr>
+					<th>Technology</th>
+					<th>Used for</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>Java 27</strong>, Maven</td>
+					<td>Language and build</td>
+			</tr>
+			<tr>
+					<td><strong>Javalin 6</strong></td>
+					<td>REST API, with routes, roles and error handling</td>
+			</tr>
+			<tr>
+					<td><strong>Hibernate</strong> + HikariCP</td>
+					<td>ORM and connection pool, including pessimistic locking for concurrent updates</td>
+			</tr>
+			<tr>
+					<td><strong>PostgreSQL 16</strong></td>
+					<td>Database in production. H2 in memory for tests</td>
+			</tr>
+			<tr>
+					<td><strong>JWT</strong> + BCrypt</td>
+					<td>Login tokens with roles (customer, restaurant owner, delivery agent, admin), and password hashing</td>
+			</tr>
+			<tr>
+					<td>Jakarta Mail + <strong>Brevo</strong></td>
+					<td>Emails on application status changes</td>
+			</tr>
+			<tr>
+					<td>Jackson, Lombok</td>
+					<td>JSON and less boilerplate</td>
+			</tr>
+	</tbody>
+</table>
+
+<h3 class="relative group">Frontend
+    <div id="frontend" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#frontend" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<table>
+	<thead>
+			<tr>
+					<th>Technology</th>
+					<th>Used for</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>React 18</strong> + <strong>Vite 5</strong></td>
+					<td>The web app</td>
+			</tr>
+			<tr>
+					<td>React Router</td>
+					<td>Pages for customers, restaurants, delivery agents and admins</td>
+			</tr>
+			<tr>
+					<td>CSS modules</td>
+					<td>Scoped styling, built from the team&rsquo;s Figma design</td>
+			</tr>
+			<tr>
+					<td>Own translation layer</td>
+					<td>Danish and English on every page</td>
+			</tr>
+	</tbody>
+</table>
+
+<h3 class="relative group">Testing and quality
+    <div id="testing-and-quality" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#testing-and-quality" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<table>
+	<thead>
+			<tr>
+					<th>Technology</th>
+					<th>Used for</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>JUnit 5</strong></td>
+					<td>~300 unit and integration tests on the backend, against H2</td>
+			</tr>
+			<tr>
+					<td><strong>Vitest</strong></td>
+					<td>Frontend unit tests, and a contract test that checks every API call in the frontend matches a route in the backend</td>
+			</tr>
+			<tr>
+					<td><strong>Playwright</strong></td>
+					<td>End-to-end tests in a real browser against a backend with test data</td>
+			</tr>
+			<tr>
+					<td><strong>JaCoCo</strong></td>
+					<td>Line coverage, with a minimum that fails the build (raised from 25% to 60%)</td>
+			</tr>
+			<tr>
+					<td><strong>SpotBugs</strong></td>
+					<td>Static analysis. High-priority findings fail the build</td>
+			</tr>
+	</tbody>
+</table>
+
+<h3 class="relative group">DevOps and infrastructure
+    <div id="devops-and-infrastructure" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#devops-and-infrastructure" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<table>
+	<thead>
+			<tr>
+					<th>Technology</th>
+					<th>Used for</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><strong>GitHub Actions</strong></td>
+					<td>CI on every pull request, CD on every merge, Playwright, and smoke tests after each deploy</td>
+			</tr>
+			<tr>
+					<td><strong>Docker</strong> + Docker Hub</td>
+					<td>One image for the backend and one for the frontend (built with nginx), tagged with the commit</td>
+			</tr>
+			<tr>
+					<td><strong>DigitalOcean</strong> droplet + Docker Compose</td>
+					<td>The production server</td>
+			</tr>
+			<tr>
+					<td><strong>Caddy</strong></td>
+					<td>Reverse proxy with automatic HTTPS</td>
+			</tr>
+			<tr>
+					<td><strong>Prometheus</strong> + <strong>Grafana</strong></td>
+					<td>Metrics and dashboards for the production backend</td>
+			</tr>
+			<tr>
+					<td>Feature flags</td>
+					<td>Unfinished features merged and deployed but switched off, and switchable on the server without a new deploy</td>
+			</tr>
+			<tr>
+					<td><strong>GitHub Projects</strong></td>
+					<td>The Kanban board</td>
+			</tr>
+	</tbody>
+</table>
+
+      </div><div class="tab__panel " data-tab-index="4">
+        <p>The course was about <strong>Kanban and DevOps</strong>, so the way we worked was as important as the code. Everything below is written down in the repository&rsquo;s <code>docs</code> folder.</p>
+
+<h3 class="relative group">Kanban
+    <div id="kanban" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#kanban" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<ul>
+<li>Issues moved through <strong>Backlog → Ready → In Progress → In Review → Done</strong>, with clear rules for each step. For example, an issue could only be Ready when it had acceptance criteria.</li>
+<li><strong>WIP limits</strong>: one issue per person at a time, and at most two user stories in progress at once. We finished what we started before starting something new.</li>
+<li><strong>Feature-driven</strong>: each epic was a feature, its user stories were sub-issues, and tasks were sub-issues of the stories. A feature was only done when it was in production.</li>
+<li>A <strong>Definition of Done</strong> for tasks, user stories and features. A story was done when it worked from database to screen and was deployed.</li>
+</ul>
+
+<h3 class="relative group">Measuring the flow
+    <div id="measuring-the-flow" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#measuring-the-flow" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<p>Every week we held a <strong>flow review</strong> and measured throughput and cycle time from the board:</p>
+<table>
+	<thead>
+			<tr>
+					<th></th>
+					<th>Week 1</th>
+					<th>Week 2</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Issues completed</td>
+					<td>17</td>
+					<td>21</td>
+			</tr>
+			<tr>
+					<td>Issues with measurable cycle time</td>
+					<td>6 of 17</td>
+					<td>20 of 21</td>
+			</tr>
+			<tr>
+					<td>Average cycle time</td>
+					<td>1.0 day</td>
+					<td>1.6 days (median 1 day)</td>
+			</tr>
+	</tbody>
+</table>
+<p>The reviews showed that <strong>In Review</strong> was where work waited, and that pull requests based on other unmerged branches caused merge problems. We changed our policies to review open pull requests before starting new work, to always branch from the newest <code>main</code>, and to set the Started date when work begins, so the numbers became reliable.</p>
+
+<h3 class="relative group">Collaboration
+    <div id="collaboration" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#collaboration" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<ul>
+<li>Nobody worked directly on <code>main</code>. Short-lived branches were merged through <strong>pull requests</strong>, and every one needed a review from another team member and a passing build.</li>
+<li><strong>Feature flags</strong> let us merge unfinished work every day instead of keeping long-lived branches.</li>
+<li>Releases followed <strong>Semantic Versioning</strong>, and all documentation was written in English.</li>
+</ul>
+
+      </div><div class="tab__panel " data-tab-index="5">
+        <p>These are the problems I learned the most from.</p>
+
+<h3 class="relative group">Feature flags that were always off in production
+    <div id="feature-flags-that-were-always-off-in-production" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#feature-flags-that-were-always-off-in-production" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<p>Features that worked locally were missing on the live site. The flags were read from <code>config.properties</code>, which is git-ignored because it holds secrets, so the Docker image built in CI never contained it, and every flag defaulted to <code>false</code>. I moved the flags to a committed <code>feature-flags.properties</code> file, and kept environment variables as an override, so a flag can still be switched off on the server without a deploy (<a href="https://github.com/Freddyboi123/MTOGO/pull/112"  target="_blank" rel="noreferrer">#112</a>).</p>
+<p><strong>Learning:</strong> separate <em>configuration</em> (shared, committed) from <em>secrets</em> (per environment), and test what actually runs in production. That is why we added smoke tests after every deploy.</p>
+
+<h3 class="relative group">Two admins deciding the same application
+    <div id="two-admins-deciding-the-same-application" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#two-admins-deciding-the-same-application" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<p>Approving a driver application saved the agent, the role and the status in separate transactions, and two admins could approve and reject the same application at once. I moved the whole decision into <strong>one transaction with a pessimistic row lock</strong> taken before the &ldquo;is it still pending?&rdquo; check. Then I wrote a test that runs two threads against the same application and checks that exactly one decision wins (<a href="https://github.com/Freddyboi123/MTOGO/pull/196"  target="_blank" rel="noreferrer">#196</a>). The confirmation email is sent after the commit, so it never holds the lock.</p>
+<p><strong>Learning:</strong> a check followed by a write is not safe under concurrency unless the row is locked, and race conditions need a test that actually runs in parallel.</p>
+
+<h3 class="relative group">Email blocked in production
+    <div id="email-blocked-in-production" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#email-blocked-in-production" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<p>Emails worked locally but not on the server, because DigitalOcean blocks the usual SMTP ports on droplets. I moved production mail to Brevo&rsquo;s SMTP relay, and made host, port and sender address configurable, so no code changes were needed (<a href="https://github.com/Freddyboi123/MTOGO/issues/133"  target="_blank" rel="noreferrer">#133</a>).</p>
+
+<h3 class="relative group">Monitoring without too many time series
+    <div id="monitoring-without-too-many-time-series" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#monitoring-without-too-many-time-series" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<p>When I added Prometheus metrics, I tagged each request with the <strong>route template</strong> (<code>/api/orders/{id}</code>) and not the actual path. Otherwise every order ID would create a new time series in Prometheus. The Prometheus UI is only reachable through an SSH tunnel, not from the internet (<a href="https://github.com/Freddyboi123/MTOGO/pull/126"  target="_blank" rel="noreferrer">#126</a>).</p>
+
+<h3 class="relative group">Quality gates that only go up
+    <div id="quality-gates-that-only-go-up" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#quality-gates-that-only-go-up" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<p>I introduced the coverage requirement at <strong>25%</strong>, just below the 28.7% we had at the time, so it couldn&rsquo;t drop. It was raised to <strong>60%</strong> as tests were added, when coverage reached 66%. A gate that starts at what you have, and is never lowered, gets accepted by the team instead of being worked around.</p>
+
+<h3 class="relative group">What I take with me
+    <div id="what-i-take-with-me" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#what-i-take-with-me" aria-label="Anchor">#</a>
+    </span>
+    
+</h3>
+<ul>
+<li>How to own a <strong>production environment</strong> for a team: server, database, HTTPS, deployment, email and monitoring.</li>
+<li>How to build a <strong>CI/CD pipeline</strong> with real quality gates, so <code>main</code> is always deployable.</li>
+<li>How to work in a <strong>Kanban</strong> team with WIP limits, a Definition of Done and flow metrics, and how to use those metrics to change the way we work.</li>
+<li>How to deliver features <strong>from database to screen</strong>, with tests on every level.</li>
+</ul>
+
+      </div></div>
+</div>
+
+
+          
+          
+          
+        </div>
+        
+        
+
+        
+
+        
+
+      </div>
+    </section>
+
+    
+    <footer class="pt-8 max-w-prose print:hidden">
+      
+  
+
+
+      
+
+    </footer>
+  </article>
+
+        
+
+
+  
+
+
+
+
+
+
+<div
+  id="scroll-to-top"
+  class="fixed bottom-6 end-6 z-50 transform translate-y-4 opacity-0 duration-200">
+  <a
+    href="#the-top"
+    class="pointer-events-auto flex h-12 w-12 items-center justify-center rounded-full bg-neutral/50 text-xl text-neutral-700 hover:text-primary-600 dark:bg-neutral-800/50 dark:text-neutral dark:hover:text-primary-400"
+    aria-label="Scroll to top"
+    title="Scroll to top">
+    &uarr;
+  </a>
+</div>
+
+      </main><footer id="site-footer" class="py-10 print:hidden">
+  
+  
+    
+  
+  <div class="flex items-center justify-between">
+    
+    
+      <p class="text-sm text-neutral-500 dark:text-neutral-400">
+          &copy;
+          2026
+          
+      </p>
+    
+
+    
+    
+      <p class="text-xs text-neutral-500 dark:text-neutral-400">
+        
+        
+        Powered by <a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
+          href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a> &amp; <a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
+          href="https://blowfish.page/" target="_blank" rel="noopener noreferrer">Blowfish</a>
+      </p>
+    
+  </div>
+  
+  
+    <script>
+ window.difyChatbotConfig = {
+  token: 'Wfh0f5nhnUjfQ9xc',
+  baseUrl: 'https://udify.app',
+  inputs: {
+    
+    
+    
+    
+  },
+  systemVariables: {
+    
+    
+  },
+  userVariables: {
+    
+    
+  },
+ }
+</script>
+<script
+ src="https://udify.app/embed.min.js"
+ id="Wfh0f5nhnUjfQ9xc"
+ defer>
+</script>
+<style>
+  #dify-chatbot-bubble-button {
+    background-color: rgb(var(--color-primary-600)) !important;
+  }
+  #dify-chatbot-bubble-window {
+    width: 24rem !important;
+    height: 40rem !important;
+  }
+</style>
+  
+</footer>
+<div
+  id="search-wrapper"
+  role="dialog"
+  aria-modal="true"
+  aria-label="Search"
+  class="invisible fixed inset-0 flex h-screen w-screen cursor-default flex-col bg-neutral-500/50 p-4 backdrop-blur-sm dark:bg-neutral-900/50 sm:p-6 md:p-[10vh] lg:p-[12vh] z-500"
+  data-url="/">
+  <div
+    id="search-modal"
+    class="flex flex-col w-full max-w-3xl min-h-0 mx-auto border rounded-md shadow-lg top-20 border-neutral-200 bg-neutral dark:border-neutral-700 dark:bg-neutral-800">
+    <header class="relative z-10 flex items-center justify-between flex-none px-2">
+      <form class="flex items-center flex-auto min-w-0">
+        <div class="flex items-center justify-center w-8 h-8 text-neutral-400">
+          <span class="relative block icon"><svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="search" class="svg-inline--fa fa-search fa-w-16" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M505 442.7L405.3 343c-4.5-4.5-10.6-7-17-7H372c27.6-35.3 44-79.7 44-128C416 93.1 322.9 0 208 0S0 93.1 0 208s93.1 208 208 208c48.3 0 92.7-16.4 128-44v16.3c0 6.4 2.5 12.5 7 17l99.7 99.7c9.4 9.4 24.6 9.4 33.9 0l28.3-28.3c9.4-9.4 9.4-24.6.1-34zM208 336c-70.7 0-128-57.2-128-128 0-70.7 57.2-128 128-128 70.7 0 128 57.2 128 128 0 70.7-57.2 128-128 128z"/></svg>
+</span>
+        </div>
+        <input
+          type="search"
+          id="search-query"
+          aria-label="Search"
+          class="flex flex-auto h-12 mx-1 bg-transparent appearance-none focus:outline-dotted focus:outline-2 focus:outline-transparent"
+          placeholder="Search"
+          tabindex="0">
+      </form>
+      <button
+        id="close-search-button"
+        class="flex items-center justify-center w-8 h-8 text-neutral-700 hover:text-primary-600 dark:text-neutral dark:hover:text-primary-400"
+        title="Close (Esc)">
+        <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path fill="currentColor" d="M310.6 361.4c12.5 12.5 12.5 32.75 0 45.25C304.4 412.9 296.2 416 288 416s-16.38-3.125-22.62-9.375L160 301.3L54.63 406.6C48.38 412.9 40.19 416 32 416S15.63 412.9 9.375 406.6c-12.5-12.5-12.5-32.75 0-45.25l105.4-105.4L9.375 150.6c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L160 210.8l105.4-105.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-105.4 105.4L310.6 361.4z"/></svg>
+</span>
+      </button>
+    </header>
+    <section class="flex-auto px-2 overflow-auto">
+      <ul id="search-results">
+        
+      </ul>
+    </section>
+  </div>
+</div>
+
+    </div>
+    
+    
+  </body>
+  
+</html>
